@@ -1,6 +1,6 @@
 
 ## Aim of this project:
-To arrive at a database of bus stops used by PMPML bus service, which is unique (one entry per stop, no repetitions and having a UID) and geo-located (every stop has a lat and long value).
+To arrive at a database of bus stops used by PMPML bus service, which is unique (one entry per stop, no repetitions and having a UID) and geo-located (every stop has a latitude and longitude value).
 
 ### Skills needed : 
 *GIS or R based computing; or QGIS basic usage with plenty of time.<br>
