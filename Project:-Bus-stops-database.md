@@ -2,11 +2,17 @@
 ## Aim of this project:
 To arrive at a database of bus stops used by PMPML bus service, which is unique (one entry per stop, no repetitions and having a UID) and geo-located (every stop has a latitude and longitude value).
 
-### Skills needed : 
-*GIS or R based computing; or QGIS basic usage with plenty of time.<br>
-*exporting data from excel to a csv,<br>
-*using OpenRefine
+## Skills needed : 
+* GIS or R based computing; or QGIS basic usage with plenty of time.
+* exporting data from excel to a csv
+* using OpenRefine
+* sorting, manipulating tabular data
+* quickly mapping any number of selected tabular data entries for spot checking; potentially creating a tool to get that done.
 
+## Project Status
+Step 5 is complete; step 6 onwards to do.
+
+## Steps
 ### 1] Starting dataset:
 Pune Open Data portal has released route mapping database in Jan 2017 
 
@@ -69,6 +75,6 @@ At the meetup on 15/4/17 we did a manual run of zooming in on a street and clust
 Once clustering by name and by location is done, now the clusters need to reviewed manually, to catch any mistakes etc. And with this, three new columns need to be created: UID, new-latitude, new-longitude. Now, to take an example, all entries for SP College bus stop (ie, one cluster) are to be given one UID, and the best lat-long pair from the multiple entries (or find the stop's actual lat-long location).
 <br> Note: Do not delete the repeating entries; do not delete any of the existing columns. We need these to link-back when creating the routes database.
 
-### Other
+## Other
 Old doc: [Project working log : Pmpml bus stops](https://docs.google.com/document/d/12hRma83L1eHpVM7LV-e9MKhnbbCzpEJe5YISKs5eJmY/edit?usp=sharing)
 
