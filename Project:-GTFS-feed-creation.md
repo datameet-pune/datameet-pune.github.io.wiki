@@ -1,0 +1,67 @@
+# Project note : GTFS conversion program
+
+Skills required : python or similar programming, reading and outputting spreadsheet/csv, an understanding of static GTFS
+
+1] keep this page open : GTFS reference (static):
+
+[https://developers.google.com/transit/gtfs/reference/](https://developers.google.com/transit/gtfs/reference/)
+
+2] I (Nikhil) have prepared a &quot;template for gtfs conversion&quot; spreadsheet here:
+
+[https://docs.google.com/spreadsheets/d/1JL5ClgiB1VFY54hg8KTkQm0T\_8xfNUwK1y4RnMWnXcg/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1JL5ClgiB1VFY54hg8KTkQm0T_8xfNUwK1y4RnMWnXcg/edit?usp=sharing)
+
+Download a copy and open it up. Check out the worksheets in it.
+
+3] Our internal database:
+
+stops.txt : the stops database, and also the stops.txt file in the gtfs.
+
+routes-db : routes database that has the route&#39;s name and timing
+
+information keyed in to its unique id. timing is either in form of
+
+timings (pipeline separated), or first trip, frequency, last trip. (i
+
+have kept one route having timings and other having frequency)
+
+sequence-db : the sequence of stops in each route. unique id&#39;s of both
+
+used. Up and down directions defined separately.
+
+These would get data filled in through the other projects on stops and routes data.
+
+4] GTFS tables/files:
+
+From the above three tables (which would be our internal db), the GTFS feed is created, which comprises of a bunch of CSV files with a .txt extension.
+
+**stops.txt** is as-is
+
+**routes.txt** - each route&#39;s id and name
+
+**trips.txt** - if a route has multiple timings instead of frequency, then it is multiplied into multiple trips here. else one trip. Oh, and separate trips for reverse direction.
+
+**frequences.txt** - if a route operates on a frequency, then its here
+
+**stop\_times.txt** - where a trip expands into sequence of stops. This is where the main computation takes place.
+
+**calendar.txt** - static for our purposes.
+
+**agency.txt** - static for our purposes.
+
+Please study the GTFS reference site for knowing more about these files/tables.
+
+5] After understanding the above (gulp!), program it so that given an input with **stops.txt, routes-db** and **sequence-db** filled in, the program generates the remaining sheets (need not be as sheets in an excel.. that was just for my convenience. Output will be each of these .txt sheets being a text file in csv format.)
+
+6] Clarification : As initial dummy data I&#39;ve copied two routes from the PMPML database (also
+
+attached), so the id&#39;s are from there. Please ignore the -D suffix as in GTFS one route will have trips defined under it going up or down. For the sake of simplicity I have not defined the return (up) journeys here yet. We&#39;ll probably have to add columns in the routes-db sheet to
+
+define timings for return trips.
+
+7] Bigger Picture:
+
+This task / project ties in to a long term process of improving PMPML through increased transparency and systemization. The global standard data format for public transit is (GTFS), which is used by Google Transit and most transit related apps. It critically needs a stop-centric database and routes info laid out in a systemized way, and from there we need to have a program that churns this data and generates GTFS.
+
+8] Open for design inputs : if you feel that the internal db can be structured in a better way, please put the better structure forward and let&#39;s adapt to that. Have to do this in consultation with the other projects if they&#39;ve started as their output is the internal db.
+
+9] Taking this forward : A GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed.
