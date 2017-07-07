@@ -10,7 +10,10 @@ To arrive at a database of bus stops used by PMPML bus service, which is unique 
 * quickly mapping any number of selected tabular data entries for spot checking; potentially creating a tool to get that done.
 
 ## Project Status
-Step 5 is complete; step 6 onwards to do.
+Step 5 is complete; step 6 onwards to do. Project is **OPEN** to join in.
+
+## Team
+Lead: Nikhil VJ, nikhil.js (at) gmail.com, +919665831250
 
 ## Steps
 ### 1] Starting dataset:
