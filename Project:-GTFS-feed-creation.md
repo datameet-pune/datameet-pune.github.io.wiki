@@ -14,19 +14,11 @@ Download a copy and open it up. Check out the worksheets in it.
 
 3] Our internal database:
 
-stops.txt : the stops database, and also the stops.txt file in the gtfs.
+**stops.txt** : the stops database, and also the stops.txt file in the gtfs.
 
-routes-db : routes database that has the route&#39;s name and timing
+**routes-db** : routes database that has the route&#39;s name and timing information keyed in to its unique id. timing is either in form of timings (pipeline separated), or first trip, frequency, last trip. (i have kept one route having timings and other having frequency) 
 
-information keyed in to its unique id. timing is either in form of
-
-timings (pipeline separated), or first trip, frequency, last trip. (i
-
-have kept one route having timings and other having frequency)
-
-sequence-db : the sequence of stops in each route. unique id&#39;s of both
-
-used. Up and down directions defined separately.
+**sequence-db** : the sequence of stops in each route. unique id&#39;s of both used. Up and down directions defined separately.
 
 These would get data filled in through the other projects on stops and routes data.
 
@@ -50,13 +42,9 @@ From the above three tables (which would be our internal db), the GTFS feed is c
 
 Please study the GTFS reference site for knowing more about these files/tables.
 
-5] After understanding the above (gulp!), program it so that given an input with **stops.txt, routes-db** and **sequence-db** filled in, the program generates the remaining sheets (need not be as sheets in an excel.. that was just for my convenience. Output will be each of these .txt sheets being a text file in csv format.)
+5] After understanding the above (gulp!), program it so that given an input with **stops.txt, routes-db** and **sequence-db** filled in, the program generates the remaining sheets (need not be as sheets in an excel.. that was just for my convenience. Output will be each of these sheets being a text file in csv format.)
 
-6] Clarification : As initial dummy data I&#39;ve copied two routes from the PMPML database (also
-
-attached), so the id&#39;s are from there. Please ignore the -D suffix as in GTFS one route will have trips defined under it going up or down. For the sake of simplicity I have not defined the return (up) journeys here yet. We&#39;ll probably have to add columns in the routes-db sheet to
-
-define timings for return trips.
+6] Clarification : As initial dummy data I&#39;ve copied two routes from the PMPML database (also attached), so the id&#39;s are from there. Please ignore the -D suffix as in GTFS one route will have trips defined under it going up or down. For the sake of simplicity I have not defined the return (up) journeys here yet. We&#39;ll probably have to add columns in the routes-db sheet to define timings for return trips.
 
 7] Bigger Picture:
 
