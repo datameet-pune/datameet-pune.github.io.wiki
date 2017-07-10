@@ -1,7 +1,18 @@
-# Project note : GTFS conversion program
+<< back to [DataMeet Pune](https://datameet-pune.github.io/) home page
 
-Skills required : python, java, php-mysql, javascript or similar programming, reading and outputting spreadsheet/csv, an understanding of static GTFS
+## Aim of this project:
+Create a program that automates the task of generating static GTFS feed of a public transit system, with the input being a simple public transit system's regular daily routes as seen in Indian cities like Pune.
 
+## Skills needed : 
+python, java, php-mysql, javascript or similar programming, reading and outputting spreadsheet/csv, an understanding of static GTFS
+
+## Project Status
+Template mentioned in step 2 is prepared, with some starter data to work with. The stops and routes info mentioned in step 3 are yet to be prepared: they will be the outputs of the stops and routes projects. All programming is still to be done, and even the framework/language to use isn't fixed yet. This project is **OPEN** to join in / take up.
+
+## Team
+Lead: Nikhil VJ, nikhil.js (at) gmail.com, +919665831250
+
+## Steps
 ### 1] GTFS reference (static):
 
 Keep this page open : [https://developers.google.com/transit/gtfs/reference/](https://developers.google.com/transit/gtfs/reference/)
@@ -54,12 +65,12 @@ As initial dummy data I&#39;ve copied two routes from the PMPML database (also a
 
 ### 7] Bigger Picture:
 
-This task / project ties in to a long term process of improving PMPML through increased transparency and systemization. The global standard data format for public transit is (GTFS), which is used by Google Transit and most transit related apps. It critically needs a stop-centric database and routes info laid out in a systemized way, and from there we need to have a program that churns this data and generates GTFS.
+This task / project ties in to a long term process of improving PMPML through increased transparency and systematization. The global standard data format for public transit is (GTFS), which is used by Google Transit and most transit related apps. It critically needs a stop-centric database and routes info laid out in a systemized way, and from there we need to have a program that churns this data and generates GTFS.
 
 ### 8] Open for design inputs 
 
-If you feel that the internal db can be structured in a better way, please put the better structure forward and let&#39;s adapt to that. Have to do this in consultation with the other projects if they&#39;ve started as their output is the internal db.
+If you feel that the internal db can be structured in a better way, please put the better structure forward and let&#39;s adapt to that. Have to do this in consultation with the other projects if they&#39;ve started, since their output is the internal db.
 
-### 9] Taking this forward
+## Taking this forward
 
-A GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed.
+A follow-on project would be creating a GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed.
