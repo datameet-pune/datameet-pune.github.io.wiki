@@ -82,10 +82,9 @@ Once clustering by name and by location is done, now the clusters need to review
 ### 8] Structuring the data to match _stops.txt_ of static GTFS
 
 * Download a copy of this ["template for gtfs conversion" spreadsheet](https://docs.google.com/spreadsheets/d/1JL5ClgiB1VFY54hg8KTkQm0T_8xfNUwK1y4RnMWnXcg/edit?usp=sharing).
-
 * See the **stops.txt** worksheet here.
-
-* See the [static GTFS reference page](https://developers.google.com/transit/gtfs/reference/stops-file) for more details on stops.txt.
+* See the [static GTFS reference page](https://developers.google.com/transit/gtfs/reference/stops-file) for more details on stops.txt. The _parent_station_ specification might come of use.
+* Fit the data accordingly. This is the output of this project.
 
 ## Other
 Old doc: [Project working log : Pmpml bus stops](https://docs.google.com/document/d/12hRma83L1eHpVM7LV-e9MKhnbbCzpEJe5YISKs5eJmY/edit?usp=sharing)
