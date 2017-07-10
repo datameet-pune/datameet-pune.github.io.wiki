@@ -79,6 +79,14 @@ At the meetup on 15/4/17 we did a manual run of zooming in on a street and clust
 Once clustering by name and by location is done, now the clusters need to reviewed manually, to catch any mistakes etc. And with this, three new columns need to be created: UID, new-latitude, new-longitude. Now, to take an example, all entries for SP College bus stop (ie, one cluster) are to be given one UID, and the best lat-long pair from the multiple entries (or find the stop's actual lat-long location).
 <br> Note: Do not delete the repeating entries; do not delete any of the existing columns. We need these to link-back when creating the routes database.
 
+### 8] Structuring the data to match _stops.txt_ of static GTFS
+
+* Download a copy of this ["template for gtfs conversion" spreadsheet](https://docs.google.com/spreadsheets/d/1JL5ClgiB1VFY54hg8KTkQm0T_8xfNUwK1y4RnMWnXcg/edit?usp=sharing).
+
+* See the **stops.txt** worksheet here.
+
+* See the [static GTFS reference page](https://developers.google.com/transit/gtfs/reference/stops-file) for more details on stops.txt.
+
 ## Other
 Old doc: [Project working log : Pmpml bus stops](https://docs.google.com/document/d/12hRma83L1eHpVM7LV-e9MKhnbbCzpEJe5YISKs5eJmY/edit?usp=sharing)
 
