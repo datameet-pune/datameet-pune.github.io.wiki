@@ -1,9 +1,9 @@
 << back to [DataMeet Pune](https://datameet-pune.github.io/) home page
 
-## Aim of this project:
+## Aim of this project
 To arrive at a database of bus stops used by PMPML bus service, which is unique (one entry per stop, no repetitions and having a UID) and geo-located (every stop has a latitude and longitude value).
 
-## Skills needed : 
+## Skills needed
 * GIS or R based computing; or QGIS basic usage with plenty of time.
 * exporting data from excel to a csv
 * using OpenRefine
@@ -26,7 +26,7 @@ Pune Open Data portal has released route mapping database in Jan 2017
 
 _Note: there are two other files that have only one sheet’s worth of the same data, so leaving them out. But here are the links to them: [en](http://opendata.punecorporation.org/Citizen/CitizenDatasets/Index?categoryId=15&dsId=56&search=route), [mr](http://opendata.punecorporation.org/Citizen/CitizenDatasets/Index?categoryId=15&dsId=57&search=route)_
 
-### 2] Combining the "376.." and "short.." sheets into one :
+### 2] Combining the "376.." and "short.." sheets into one
 
 [All routes.csv](http://nikhilvj.cu.cc/wp-content/uploads/2017/04/All-routes.csv)
 
@@ -36,10 +36,12 @@ The all-routes listing has both brts and non-brts stops, coded as per route numb
 
 ![Swargate](http://i.imgur.com/H5JSX6Xl.jpg)
 
-### 3] BRTS stops :
+### 3] BRTS stops
 We have a unique listing, with lat-long info.
 
 [brts unique stops.csv](http://nikhilvj.cu.cc/wp-content/uploads/2017/04/brts-unique-stops.csv)
+
+[![brts unique stops](http://i.imgur.com/aMHk1gtm.png)](http://i.imgur.com/aMHk1gt.png) _(click to see full image)_
 
 To do: Create a unique id column and assign a UID to each distinct stop.
 
@@ -47,7 +49,7 @@ _Nikhil: Recommending a coding convention we had arrived at earlier : 6 chars, f
 example: for Swargate: SWRGT1, SWRGT2 etc.<br>
 ... this said, feel free to explore and arrive at your own coding convention. I'll recommend to not have just random numbering, rather have some way of coding in the general name of the stop so that when someone is reading these codes they can reasonably identify them. It makes debugging a lot easier._
 
-### 4] Non-BRTS stops:
+### 4] Non-BRTS stops
 We have a unique names list, but without lat-long info.
 
 ## Steps
@@ -80,8 +82,11 @@ At the meetup on 15/4/17 we did a manual run of zooming in on a street and clust
 
 ### 3] Manual Clustering and UID, Lat-long assigning
 
-Once clustering by name and by location is done, now the clusters need to reviewed manually, to catch any mistakes etc. And with this, three new columns need to be created: UID, new-latitude, new-longitude. Now, to take an example, all entries for SP College bus stop (ie, one cluster) are to be given one UID, and the best lat-long pair from the multiple entries (or find the stop's actual lat-long location).
-<br> Note: Do not delete the repeating entries; do not delete any of the existing columns. We need these to link-back when creating the routes database.
+Once clustering by name and by location is done, now the clusters need to reviewed manually, to catch any mistakes etc. And with this, three new columns need to be created: UID, new-latitude, new-longitude. 
+
+Now, to take an example, all entries for **SP College bus stop** (ie, one cluster) are to be given one **UID**, and the best **lat-long pair** of values from the BRT list or one of the multiple entries of the same stop (or find the stop's actual lat-long location by some external means).
+
+_Note: Do not delete the repeating entries; do not delete any of the existing columns. We need these to link-back when creating the routes database._
 
 ### 4] Structuring the data to match _stops.txt_ of static GTFS
 
