@@ -4,11 +4,13 @@
 To arrive at a database of bus stops used by PMPML bus service, which is unique (one entry per stop, no repetitions and having a UID) and geo-located (every stop has a latitude and longitude value).
 
 ## Skills needed
-* GIS or R based computing; or QGIS basic usage with plenty of time.
-* exporting data from excel to a csv
-* using OpenRefine
-* sorting, manipulating tabular data
-* quickly mapping any number of selected tabular data entries for spot checking; potentially creating a tool to get that done.
+Some or all of the following may be required:
+
+* GIS or R based computing
+* QGIS or similar GIS applications
+* OpenRefine
+* Formulae and manipulating tabular data in MS Excel / LibreOffice Calc / Google Spreadsheets
+* quickly mapping any number of tabular data entries for spot checking; potentially creating a tool or spreadsheet formula to get that done.
 
 ## Project Status
 Step 1 is complete (for English stop names, not marathi); step 2 onwards to do. Project is **OPEN** to join in.
