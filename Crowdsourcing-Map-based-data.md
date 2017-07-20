@@ -15,7 +15,8 @@ They made a custom web form to take a map location as input, and redirected it t
 
 <https://storymaps.arcgis.com/en/app-list/crowdsource/>
 <br>Story Map Crowdsource by ESRI
-<br>Open source and hosted app for collecting map based data on topics of our choice. This seems geared towards collecting photos.
+<br>App for collecting map based data on topics of our choice. This seems geared towards collecting photos.
+<br>\>\> Nope, we need a paid subscription for it.
 
 <https://www.e-education.psu.edu/geog585/node/737>
 <br>VGI (volunteered geographic information) and crowdsourced data collection<br>
