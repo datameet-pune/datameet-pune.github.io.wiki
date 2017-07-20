@@ -39,9 +39,11 @@ The all-routes listing has both brts and non-brts stops, coded as per route numb
 ![Swargate](http://i.imgur.com/H5JSX6Xl.jpg)
 
 ### 1.3) BRTS stops
-We have a unique listing, with lat-long info.
+We have a unique listing, with lat-long info. 
 
-[brts unique stops.csv](http://nikhilvj.cu.cc/wp-content/uploads/2017/04/brts-unique-stops.csv)
+See it loaded on this web map: <http://arcg.is/1OOq5f>
+
+Download CSV: [brts unique stops.csv](http://nikhilvj.cu.cc/wp-content/uploads/2017/04/brts-unique-stops.csv)
 
 [![brts unique stops](http://i.imgur.com/aMHk1gtm.png)](http://i.imgur.com/aMHk1gt.png) _(click to see full image)_
 
