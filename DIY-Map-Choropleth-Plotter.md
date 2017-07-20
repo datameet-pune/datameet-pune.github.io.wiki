@@ -1,0 +1,1 @@
+![Design for DIY choropleth plotter](http://i.imgur.com/zdKfALz.jpg)
