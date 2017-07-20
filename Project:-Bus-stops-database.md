@@ -49,10 +49,6 @@ Download CSV: [brts unique stops.csv](http://nikhilvj.cu.cc/wp-content/uploads/2
 
 To do: Create a unique id column and assign a UID to each distinct stop.
 
-_Nikhil: Recommending a coding convention we had arrived at earlier : 6 chars, first 5 chars being an acronym of the stop such that a reader can make out which stop it is; and then last char being a serial number in case there are multiple stops at that location.<br>
-example: for Swargate: SWRGT1, SWRGT2 etc.<br>
-... this said, feel free to explore and arrive at your own coding convention. I'll recommend to not have just random numbering, rather have some way of coding in the general name of the stop so that when someone is reading these codes they can reasonably identify them. It makes debugging a lot easier._
-
 ### 1.4) Non-BRTS stops
 We have a unique names list, but without lat-long info. 
 
@@ -86,7 +82,12 @@ _Recommendation from Nikhil: We can use a tool called [OpenRefine](http://openre
 * Open the spreadsheet, go to BRTS worsheet. 
 * If you're a member of this project, the team lead would have given you editor access.
 * Create a column called "UID" if it is not already made.
-* Assign each stop a UID. See the recommendations in [1.3)](#13-brts-stops).
+* Assign each stop a UID. See the recommendations below.
+
+_Nikhil: Recommending a coding convention we had arrived at earlier : 6 chars, first 5 chars being an acronym of the stop such that a reader can make out which stop it is; and then last char being a serial number in case there are multiple stops at that location.<br>
+example: for Swargate: SWRGT1, SWRGT2 etc.<br>
+... this said, feel free to explore and arrive at your own coding convention. I'll recommend to not have just random numbering, rather have some way of coding in the general name of the stop so that when someone is reading these codes they can reasonably identify them. It makes debugging a lot easier._
+
 
 ### 2.3) Geo-spatial clustering
 
