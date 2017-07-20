@@ -23,3 +23,4 @@ We'll be using this space to document the projects we do.
 
 ### [[Crowdsourcing Map-based data]]
 
+### [[DIY Map Choropleth Plotter]]
