@@ -30,5 +30,5 @@ We'll be using this space to document the projects we do.
 * Venny : online Venn diagram generator <http://bioinfogp.cnb.csic.es/tools/venny/>
 * Diff checker : <https://www.diffchecker.com/diff>
 * Count duplicates in a list : <http://www.somacon.com/p568.php>
-* Remove duplicate lines : <http://www.somacon.com/p568.php>
+* Remove duplicate lines : <http://textmechanic.com/text-tools/basic-text-tools/remove-duplicate-lines/>
 * Imgur : online image hosting: <https://imgur.com>
