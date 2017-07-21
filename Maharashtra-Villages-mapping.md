@@ -21,5 +21,6 @@
 ### Version numbers explanation
 * v1: First dump we received of MH Villages shapefile. This had only 2001 census codes; and did not have 2011 census codes nor did it have the names of the villages.
 * v2: Second dump of MH Villages shapefile with 2001, 2011 census codes and village names too. So we decided to work with this.
+* v2.2 (deprecated): This was an attempt to get around the challenge of repeating village codes and blanks through QGIS's dissolve function. But it distorted the whole shapefile too much, so we abandoned this one.
 * v2W1: made for use in web interface. New columns added to have a unique, non-blank field for indexing. Also, some initially detected obvious errors were fixed (tracked in tracking sheet)
 * v2W2: Optimized v2W1 to smaller size by using the simplify feature on mapshaper.org. (zipped shapefile is 32mb; was 122mb earlier)
