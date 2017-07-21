@@ -24,8 +24,8 @@ Skip ahead to section 3.1 (“Map Warping : Get set”), point
 
  4] Pick a map, click the link to open. Follow the instructions in the guide opened earlier and warp it. 
 
-5] Go just till section 3.3 (“Map Warping : Preview and Export”) and then contact me (Nikhil) on nikhil.js@gmail.com . I’ll add you to the spreadsheet so you can mark which map is done.
+5] Go just till section 3.3 (“Map Warping : Preview and Export”) and then contact me (Nikhil) on nikhil.js (@) gmail.com . I’ll add you to the spreadsheet so you can mark which map is done.
 
 6] If you’re feeling good then go back to the spreadsheet and pick another map to warp.
 
-7] Once we’re done, we’ll load them up on this page: [http://nikhilvj.cu.cc/files/overlap.html](http://nikhilvj.cu.cc/files/overlap.html) (change the drop-down to see the older DPs there to get a feel of what we’re trying to achieve here)
+7] Once we’re done, we’ll load them up on this page: <https://answerquest.github.io/overlap.html> (change the drop-down to see the older DPs there to get a feel of what we’re trying to achieve here)
