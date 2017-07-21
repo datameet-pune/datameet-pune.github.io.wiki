@@ -1,14 +1,25 @@
 [<img align="right" src="https://raw.githubusercontent.com/datameet-pune/datameet-pune.github.io/master/images/punedistchoro.jpg" alt="" width="300" height="261" />](https://raw.githubusercontent.com/datameet-pune/datameet-pune.github.io/master/images/punedistchoro.jpg)
 
-### Maharashtra Villages mapping
+## Maharashtra Villages mapping
 
 * [Write-up on the project](https://craigdsouza.github.io/village_mapping/)
 * [Tracking sheet](http://tinyurl.com/dmpune17916)
 
-#### Web interface : 
+### Processing shapefile for use in web interface
+* Challenge: With many shapes with repeating village codes of 2011 census, the original shapefile we had could not be used in web-based programs. As it needs at least one column/field with unique and non-blank values. 
+* Also, there were several blanks (shapes without any 2011 census code assigned) and it might be better to serialize them and have a way to track them too.
+* Therefore we decided to copy the 2011 codes to a new field/column, NEWCD2011, and there rename the repeating village codes by suffix R01, R02 etc. And the blanks were assigned numbers followed by district code. eg: B001D497 , B002D497 , B003D497. Full log of this process is linked below.
 * [Log of processing shapefile for web interface(https://docs.google.com/document/d/1JzdHpGpuNBqad717gLa2M2hQ1rMMLLv6FWdxw6-b9Cs/edit?usp=sharing)
 * [Download the MH Villages v2W2 shapefile](https://drive.google.com/open?id=0B3gxOiUzXTR-RVdZNXh4X1huUG8) (output of above)
+
+### Web interface
 * [Choropleth visualization of census data for MH villages](https://bnamita.github.io/Village_Mapping_v2/) created by Namita B :: [project on github](https://github.com/bnamita/Village_Mapping_v2/tree/master)
 * [upload-your-own-csv version](https://github.com/bnamita/Village_Mapping_v2/tree/Upload-own-csv)
 
-Related : [IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
+### Related
+[IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
+
+### Version numbers explanation:
+* v2: processed version of the original MH Villages shapefile which is implicitly considered as v1. Some immediate errors were corrected (tracked in the tracking sheet). This has sub-versions:
+* v2W1: made for use in web interface. New columns added to have a unique, non-blank field for indexing.
+* v2W2: Optimized to smaller size by using the simplify feature on mapshaper.org
