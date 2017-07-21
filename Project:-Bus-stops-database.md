@@ -76,37 +76,70 @@ _Recommendation from Nikhil: We can use a tool called [OpenRefine](http://openre
 1. Loaded all the data into [this google spreadsheet](https://drive.google.com/open?id=1akjl1ntbA3NcUkxCMoCp_3CZ8MoAwV65xqOPAIh_g3I). We can work on assigning UID etc there. First worksheet has all the bus stop entries combined, with english names normalized (as described above). This is split back into the original lists in subsequent worksheets.
 1. This data can be used for next steps.
 
-### 2.2) Assigning a UID to BRTS stops
+### 2.2) Some corrections in the data
+
+Ran a duplicates check on the codes in the routes list. Made some corrections and noted some anomalies.
+
+all routes list : finding duplicates:
+
+      10 | 23-U	23-U-20
+       2 | 147A-D	147A-D-03
+       2 | 2-D	2-D-00
+       2 | 345-U	345-U-31
+       2 | 58P-D	58P-D-00
+
+* fixed repeating 23-U-20 entries that were to be 23-U-20, 21...29
+* 147A-D-03 was repeating instead of being -03,-04, so fixed that and shifted ahead the numbers of the subsequent entries
+* similar fixes for 2-D-00, 345-U-31
+* noticed 348-D.. stops sequence will need some work, can be done in next project (routes db)
+* route 58P-D : both up and down sequences have been mixed up, can be done in next project
+
+
+**----Following steps are yet to do----**
+
+
+### 2.3) Assigning a UID to BRTS stops and non-BRTS stops lists
 
 * Since we already have a unique stops listing here, let's assign a UID to these.
 * Open the spreadsheet, go to BRTS worsheet. 
 * If you're a member of this project, the team lead would have given you editor access.
 * Create a column called "UID" if it is not already made.
 * Assign each stop a UID. See the recommendations below.
+* Do the same for the non-BRTS stops list too.
 
 _Nikhil: Recommending a coding convention we had arrived at earlier : 6 chars, first 5 chars being an acronym of the stop such that a reader can make out which stop it is; and then last char being a serial number in case there are multiple stops at that location.<br>
 example: for Swargate: SWRGT1, SWRGT2 etc.<br>
 ... this said, feel free to explore and arrive at your own coding convention. I'll recommend to not have just random numbering, rather have some way of coding in the general name of the stop so that when someone is reading these codes they can reasonably identify them. It makes debugging a lot easier._
 
 
-### 2.3) Geo-spatial clustering
+### 2.4) Separating the routes data: BRTS side
 
-At the meetup on 15/4/17 we did a manual run of zooming in on a street and clustering stops that were very close to each other. We then saw the attributes and found them to have two distinct names. This sort of clustering could be automated and then we can go through the clusters manually.
+* Here's a Venn diagram of stop names, between all routes sheet and BRTS stops sheet:
+* ![http://i.imgur.com/dbrb0sG.png](http://i.imgur.com/dbrb0sG.png)
+* Let's separate out the routes data as per this diagram. The entries in the intersection reference stops in the BRTS stops list. The remaining would reference stops in the non-BRTS stops list.
+* Pull UID from the BRTS stops sheet into the BRTS-side separated routes data. Do this using R or excel formulas (like `MATCH, INDEX`)
+* Pull the lat-longs also, and compare the distance between route entry location and referenced BRTS stop location. Find out any anomalies. In the absence of anomalies, consider the lat-long co-ords from BRTS stops sheet as the standard for that stop.
 
-### 2.4) Manual Clustering and UID, Lat-long assigning
+### 2.5) Separating the routes data: nonBRTS side
 
-Once clustering by name and by location is done, now the clusters need to reviewed manually, to catch any mistakes etc. And with this, three new columns need to be created: UID, new-latitude, new-longitude. 
+* Do the same as described above with the nonBRTS stops, ie, intersect the remaining routes sheet with nonBRTS stops list and get nonBRTS-side separated routes data.
+* Pull in the UID.
+* Since the nonBRTS stops don't have lat-long, we have to go through the different lat-longs in the routes listing and pick the one that's best, or look at satellite view and find the stop's actual location.
 
-Now, to take an example, all entries for **SP College bus stop** (ie, one cluster) are to be given one **UID**, and the best **lat-long pair** of values from the BRT list or one of the multiple entries of the same stop (or find the stop's actual lat-long location by some external means).
+### 2.6) Reconcile the outliers
 
-_Note: Do not delete the repeating entries; do not delete any of the existing columns. We need these to link-back when creating the routes database._
+ie, stops in routes list, BRTS and nonBRTS stops list that did not match each other. They would be few in number and from visual inspection some matches would be found. If there are still stops in routes data that don't have any match, and by seeing lat-long locations they don't seem to belong to any other stop, then create new entries for them in the nonBRTS sheet, and assign UID and lat-long.
 
-### 2.5) Structuring the data to match _stops.txt_ of static GTFS
+### 2.7) Put Humpty Dumpty back together again
+
+ie, get the routes back together: BRTS side, nonBRTS side, outliers. We will now have routes data where all rows have UID. This data will be used in the next project, routes database.
+
+### 2.8) Structuring stops data to match _stops.txt_ of static GTFS
 
 * Download a copy of this ["template for gtfs conversion" spreadsheet](https://docs.google.com/spreadsheets/d/1JL5ClgiB1VFY54hg8KTkQm0T_8xfNUwK1y4RnMWnXcg/edit?usp=sharing).
 * See the **stops.txt** worksheet here.
 * See the [static GTFS reference page](https://developers.google.com/transit/gtfs/reference/stops-file) for more details on stops.txt. The _parent_station_ specification might come of use.
-* Fit the data accordingly. This is the output of this project.
+* Fit the data in accordingly, from BRTS and nonBRTS stops sheets. This is the output of this project.
 
 ## Other
 Old doc: [Project working log : Pmpml bus stops](https://docs.google.com/document/d/12hRma83L1eHpVM7LV-e9MKhnbbCzpEJe5YISKs5eJmY/edit?usp=sharing)
