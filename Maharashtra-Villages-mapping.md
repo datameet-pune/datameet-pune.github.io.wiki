@@ -9,7 +9,7 @@
 * Challenge: With many shapes with repeating village codes of 2011 census, the original shapefile we had could not be used in web-based programs. As it needs at least one column/field with unique and non-blank values. 
 * Also, there were several blanks (shapes without any 2011 census code assigned) and it might be better to serialize them and have a way to track them too.
 * Therefore we decided to copy the 2011 codes to a new field/column, NEWCD2011, and there rename the repeating village codes by suffix R01, R02 etc. And the blanks were assigned numbers followed by district code. eg: B001D497 , B002D497 , B003D497. Full log of this process is linked below.
-* [Log of processing shapefile for web interface(https://docs.google.com/document/d/1JzdHpGpuNBqad717gLa2M2hQ1rMMLLv6FWdxw6-b9Cs/edit?usp=sharing)
+* [Log of processing shapefile for web interface](https://docs.google.com/document/d/1JzdHpGpuNBqad717gLa2M2hQ1rMMLLv6FWdxw6-b9Cs/edit?usp=sharing)
 * [Download the MH Villages v2W2 shapefile](https://drive.google.com/open?id=0B3gxOiUzXTR-RVdZNXh4X1huUG8) (output of above)
 
 ### Web interface
