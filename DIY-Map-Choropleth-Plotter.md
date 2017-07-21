@@ -20,5 +20,4 @@ A web page / app where people can upload map data and tabular data and link the 
 What we want to do another iteration of this, where even map data can be made user-loaded. Then the application can work for any place and any data, plus the programmers are set free from the burdens _(and potential licensing complications)_ of having to host any of the data.
 
 ### Links
-* <http://mapshaper.org/> : Mapshaper. User can be asked to load their map there for previewing, figuring out the metadata, and also for simplifying the map which considerably reduced the size while keeping 
-* 
+* <http://mapshaper.org/> : Mapshaper. Users can be asked to load their map there for previewing, figuring out the metadata, and also for simplifying the map which considerably reduces the size while keeping shapes intact.
