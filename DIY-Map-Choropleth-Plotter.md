@@ -17,7 +17,7 @@ A web page / app where people can upload map data and tabular data and link the 
 <br>Mapping village census data (by district) for Maharashtra
 <br>By Namita B. With map data pre-determined, either census or custom CSV data can be plotted. And several features like search-as-you-type, labels at high zoom, saving map snapshot etc implemented. 
 
-What we want to do is the next step from this, where even map data can be made user-determined. Then the application can work for any place and any data, plus the programmers are set free from the burdens _(and potential licensing complications)_ of having to host any of the data.
+What we want to do another iteration of this, where even map data can be made user-loaded. Then the application can work for any place and any data, plus the programmers are set free from the burdens _(and potential licensing complications)_ of having to host any of the data.
 
 ### Links
 * <http://mapshaper.org/> : Mapshaper. User can be asked to load their map there for previewing, figuring out the metadata, and also for simplifying the map which considerably reduced the size while keeping 
