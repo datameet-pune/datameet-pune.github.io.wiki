@@ -18,7 +18,7 @@
 ### Related
 * [IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
 
-### Version numbers explanation:
+### Version numbers explanation
 * v1: First dump we received of MH Villages shapefile. This had only 2001 census codes; and did not have 2011 census codes nor did it have the names of the villages.
 * v2: Second dump of MH Villages shapefile with 2001, 2011 census codes and village names too. So we decided to work with this.
 * v2W1: made for use in web interface. New columns added to have a unique, non-blank field for indexing. Also, some initially detected obvious errors were fixed (tracked in tracking sheet)
