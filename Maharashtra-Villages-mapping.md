@@ -1,4 +1,4 @@
-### [<img align="right" src="images/punedistchoro.jpg" alt="" width="300" height="261" />](images/punedistchoro.jpg)Maharashtra Villages mapping
+### [<img align="right" src="https://raw.githubusercontent.com/datameet-pune/datameet-pune.github.io/master/images/punedistchoro.jpg" alt="" width="300" height="261" />](images/punedistchoro.jpg)Maharashtra Villages mapping
 
   * [Write-up on the project](https://craigdsouza.github.io/village_mapping/)
   * [Tracking sheet](http://tinyurl.com/dmpune17916)
