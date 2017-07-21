@@ -34,3 +34,5 @@ We'll be using this space to document the projects we do.
 * Count duplicates in a list : <http://www.somacon.com/p568.php>
 * Remove duplicate lines : <http://textmechanic.com/text-tools/basic-text-tools/remove-duplicate-lines/>
 * Imgur : online image hosting: <https://imgur.com>
+* Word file to markdown converter : <https://word-to-markdown.herokuapp.com/>
+* Rich text to markdown converter : <http://markitdown.medusis.com/>
