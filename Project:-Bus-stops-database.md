@@ -9,8 +9,8 @@ Some or all of the following may be required:
 * GIS or R based computing
 * QGIS or similar GIS applications
 * OpenRefine
-* Formulae and manipulating tabular data in MS Excel / LibreOffice Calc / Google Spreadsheets
-* quickly mapping any number of tabular data entries for spot checking; potentially creating a tool or spreadsheet formula to get that done.
+* Formulae and manipulating tabular data in MS Excel / LibreOffice Calc / Google Spreadsheets, or loading the data to a database and running queries to do the same thing
+* quickly mapping any number of tabular data entries for spot checking
 
 ## Project Status
 Step 1 is complete (for English stop names, not marathi); step 2 onwards to do. Project is **OPEN** to join in.
@@ -75,6 +75,8 @@ _Recommendation from Nikhil: We can use a tool called [OpenRefine](http://openre
 1. Analysis: Number of unique stop names has reduced from 2396 to 2320 post normalizing. Of this, 96.4% are referenced in BRT or nonBRT unique stop listings, which means they just have to be assigned a UID, and through direct text matching their entries in the full listing can be assigned the UID too. With some manual inspection and lat-long lookup, it may be possible to reconcile the outlier entries too. [See Screenshot](http://i.imgur.com/0hq25tr.png)
 1. Loaded all the data into [this google spreadsheet](https://drive.google.com/open?id=1akjl1ntbA3NcUkxCMoCp_3CZ8MoAwV65xqOPAIh_g3I). We can work on assigning UID etc there. First worksheet has all the bus stop entries combined, with english names normalized (as described above). This is split back into the original lists in subsequent worksheets.
 1. This data can be used for next steps.
+
+**Note: From this point onwards, all mentions of "stop name", "names" refer to the Normalized stop names, not the original stop names.**
 
 ### 2.2) Some corrections in the data
 
