@@ -2,7 +2,8 @@ Welcome to the datameet-pune.github.io wiki!
 
 We'll be using this space to document the projects we do.
 
-[Click here](https://datameet-pune.github.io) to go back to the main site page.
+[Click here](https://datameet-pune.github.io) to go to the main site page.
+
 
 ## Transport
 
@@ -12,6 +13,8 @@ We'll be using this space to document the projects we do.
 * [[Project: GTFS feed creation]]
 
 ### [[MSRTC data]]
+
+----
 
 ## Maps, Administrative
 
@@ -23,9 +26,13 @@ We'll be using this space to document the projects we do.
 
 ### [[Pune Development Plan]]
 
+----
+
 ## Water
 
 ### [[Water Cup 2017 participating villages]]
+
+----
 
 ## Tools (across topics)
 
@@ -35,7 +42,9 @@ We'll be using this space to document the projects we do.
 
 ### [[Match the Following]]
 
-## Useful tools
+----
+
+## Useful tools online
 
 * Venny : online Venn diagram generator <http://bioinfogp.cnb.csic.es/tools/venny/>
 * Diff checker : <https://www.diffchecker.com/diff>
