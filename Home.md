@@ -4,12 +4,16 @@ We'll be using this space to document the projects we do.
 
 [Click here](https://datameet-pune.github.io) to go back to the main site page.
 
-## Projects
+## Transport
 
-### PMPML / Bus / public transport related
+### PMPML
 * [[Project: Bus stops database]]
 * [[Project: Bus routes database]]
 * [[Project: GTFS feed creation]]
+
+### [[MSRTC data]]
+
+## Maps, Administrative
 
 ### [[Maharashtra Villages mapping]]
 
@@ -19,9 +23,11 @@ We'll be using this space to document the projects we do.
 
 ### [[Pune Development Plan]]
 
-### [[MSRTC data]]
+## Water
 
 ### [[Water Cup 2017 participating villages]]
+
+## Tools (across topics)
 
 ### [[Crowdsourcing Map-based data]]
 
