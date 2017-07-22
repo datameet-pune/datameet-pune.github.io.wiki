@@ -1,4 +1,4 @@
-![http://i.imgur.com/sxe1CeM.png]
+![overlap screenshot](http://i.imgur.com/sxe1CeM.png)
 
 ## Aim
 To overlay multiple static maps like Development Plan maps over a pan-and-zoom web map
@@ -10,6 +10,7 @@ Development Plan and similar maps are typically released as PDF exports or image
 There is a website called <mapwarper.net>. We can upload a map image and 'pin' it to a web map. It then 'warps' the image to fit the web map. After this, the website publishes this warped map as a map tiles source, similar to how google or OSM or Mapox publish their maps.
 
 Nikhil has created this script : **[overlap.html](https://answerquest.github.io/overlap.html)** which overlays these warped maps on top of a normal map layer. There is an opacity fader to fade in or fade out the overlay. Change the dropdown to see the older development plan maps.
+![overlap gif](http://i.imgur.com/Qi4CJSe.gifv)
 
 So the tool is ready; now the maps need to be warped.
 
