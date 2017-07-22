@@ -12,25 +12,25 @@ We'll be using this space to document the projects we do.
 * [[Project: Bus routes database]]
 * [[Project: GTFS feed creation]]
 
-### [[MSRTC data]]
+#### [[MSRTC data]]
 
 ----
 
 ## Maps, Administrative
 
-### [[Maharashtra Villages mapping]]
+#### [[Maharashtra Villages mapping]]
 
-### [[Pune Wards, Elections]]
+#### [[Pune Wards, Elections]]
 
-### [[Pune Budget data]]
+#### [[Pune Budget data]]
 
-### [[Pune Development Plan]]
+#### [[Pune Development Plan]]
 
 ----
 
 ## Water
 
-### [[Water Cup 2017 participating villages]]
+#### [[Water Cup 2017 participating villages]]
 
 ----
 
