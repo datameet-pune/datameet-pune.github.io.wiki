@@ -73,4 +73,6 @@ If you feel that the internal db can be structured in a better way, please put t
 
 ## Taking this forward
 
-A follow-on project would be creating a GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed.
+A follow-on project would be creating a GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed. Below are some mockups created by Nikhil:
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/CQyeU"><a href="//imgur.com/CQyeU">Bus stops and routes management GUI</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
