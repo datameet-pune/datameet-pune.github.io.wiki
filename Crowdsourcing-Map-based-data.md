@@ -26,6 +26,9 @@ Theory. No code. :<
 <br>Answer on stackexchange on using <https://opendata.socrata.com> , example of a map with a submission form.
 
 
-
-
+## Resources for custom web form submitting to google former
+* Search "custom web form submit to a google form"
+* <https://github.com/heaversm/google-custom-form>
+* <https://wiki.base22.com/display/btg/Send+data+to+Google+docs+using+a+web+form+and+AJAX>
+* <http://bionicteaching.com/custom-web-form-to-google-sheets/>
 
