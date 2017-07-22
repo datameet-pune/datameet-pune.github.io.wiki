@@ -1,10 +1,27 @@
-## Aim
-To have a tool/platform using which we can collect map-based data for any topic.
+# What kind of data might we gather
+
+Brainstorming:
+
+* groundwater data
+* urban farms
+* ranwater harvesting
+* solar water heater usage
+* composting
+* waste segregation
+* industries / factories
+* govt offices
+* rent, prices of housing and shops
+* create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
+
+# Project: Tool for Crowdsourcing map based data
+
+### Aim
+To have a tool/platform using which we can collect (and share as we're collecting) map-based data for any topic.
 
 > Q. Why not use Openstreetmap?
 > <br>A. Because the data we want to collect may be map-based, but not cartographic or appropriate for putting on a general-purpose map. Example: Rent prices
 
-## Links:
+### Links:
 
 <http://overpass-turbo.eu/s/qtM>
 <br>Query on Overpass Turbo (Openstreetmap's data extractor) for "highway"="bus_stop" and "amenity"="bus_station" in Maharashtra.
@@ -25,25 +42,8 @@ Theory. No code. :<
 <https://gis.stackexchange.com/a/19662/44746>
 <br>Answer on stackexchange on using <https://opendata.socrata.com> , example of a map with a submission form.
 
-
-## Resources for custom web form submitting to google former
+### Resources for custom web form submitting to google former
 * Search "custom web form submit to a google form"
 * <https://github.com/heaversm/google-custom-form>
 * <https://wiki.base22.com/display/btg/Send+data+to+Google+docs+using+a+web+form+and+AJAX>
 * <http://bionicteaching.com/custom-web-form-to-google-sheets/>
-
-## What kind of data might we gather
-
-Brainstorming:
-
-* groundwater data
-* urban farms
-* ranwater harvesting
-* solar water heater usage
-* composting
-* waste segregation
-* industries / factories
-* govt offices
-* rent, prices of housing and shops
-* create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
-
