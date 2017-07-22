@@ -1,1 +1,1 @@
-Wiki of DataMeet Pune chapter. Go to [Home page](https://datameet-pune.github.io/) | [[Wiki home|Home]]
+Wiki of DataMeet Pune chapter. Go to [[Wiki home|Home]] | [Home page](https://datameet-pune.github.io/)
