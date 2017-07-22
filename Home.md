@@ -36,3 +36,4 @@ We'll be using this space to document the projects we do.
 * Imgur : online image hosting: <https://imgur.com>
 * Word file to markdown converter : <https://word-to-markdown.herokuapp.com/>
 * Rich text to markdown converter : <http://markitdown.medusis.com/>
+* GIF Maker : <http://gifmaker.me/>
