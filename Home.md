@@ -13,7 +13,7 @@ We'll be using this space to document the projects we do.
 
 ### [[Pune Wards, Elections]]
 
-### [[Pune Budget]]
+### [[Pune Budget data]]
 
 ### [[Pune Development Plan]]
 
