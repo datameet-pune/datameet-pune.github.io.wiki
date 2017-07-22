@@ -1,5 +1,3 @@
-<< back to [DataMeet Pune](https://datameet-pune.github.io/) home page
-
 ## Aim of this project:
 Create a program that automates the task of generating static GTFS feed of a public transit system, with the input being a simple public transit system's regular daily routes as seen in Indian cities like Pune.
 
