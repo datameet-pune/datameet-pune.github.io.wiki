@@ -34,13 +34,15 @@ We'll be using this space to document the projects we do.
 
 ----
 
-## Tools (across topics)
+## Projects for creating apps/scripts/tools (across topics)
 
-### [[Crowdsourcing Map-based data]]
+#### [[Crowdsourcing Map-based data]]
 
-### [[DIY Map Choropleth Plotter]]
+#### [[DIY Map Choropleth Plotter]]
 
-### [[Match the Following]]
+#### [[Match the Following]]
+
+#### [[Find shape from lat-long]]
 
 ----
 
