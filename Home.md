@@ -4,6 +4,8 @@ We'll be using this space to document the projects we do.
 
 [Click here](https://datameet-pune.github.io) to go back to the main site page.
 
+## Projects
+
 ### PMPML / Bus / public transport related
 * [[Project: Bus stops database]]
 * [[Project: Bus routes database]]
