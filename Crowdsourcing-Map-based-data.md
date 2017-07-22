@@ -12,6 +12,7 @@ Brainstorming:
 * govt offices
 * rent, prices of housing and shops
 * create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
+* prices of different items : food, FMCGs, hardware, services etc : tracking it over time
 
 # Project: Tool for Crowdsourcing map based data
 
