@@ -1,0 +1,10 @@
+* Budget 2017-18 released in excel format: <http://www.punecorporation.org/en/budget-2017-2018>
+* See [work done](http://ourpuneourbudget.in/) on 2016-17 budget (data curation, visualization)
+
+### What we can do
+
+* Curate the 2017-18 data to bring it to a unified flat structure (similar work was done by Nikhil for 2016-17 budget)
+* Put the budget data online in a searchable table, similar to what [Ravikant did with Water Cup Villages data](http://bricks.curioussouls.in/watercup/).
+* Make an online database and a query system using which any user 
+* Put multiple years' data into the same database and start exploring it all using queries, data viz, year-on-year comparison etc.
+* Bring out ward-wise (using ward number info given in some of the entries) various expenditures.
