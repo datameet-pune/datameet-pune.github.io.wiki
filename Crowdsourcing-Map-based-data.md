@@ -1,5 +1,5 @@
 ## Aim
-To have a tool using which we can collect map-based data for any topic.
+To have a tool/platform using which we can collect map-based data for any topic.
 
 > Q. Why not use Openstreetmap?
 > <br>A. Because the data we want to collect may be map-based, but not cartographic or appropriate for putting on a general-purpose map. Example: Rent prices
@@ -31,4 +31,19 @@ Theory. No code. :<
 * <https://github.com/heaversm/google-custom-form>
 * <https://wiki.base22.com/display/btg/Send+data+to+Google+docs+using+a+web+form+and+AJAX>
 * <http://bionicteaching.com/custom-web-form-to-google-sheets/>
+
+## What kind of data might we gather
+
+Brainstorming:
+
+* groundwater data
+* urban farms
+* ranwater harvesting
+* solar water heater usage
+* composting
+* waste segregation
+* industries / factories
+* govt offices
+* rent, prices of housing and shops
+* create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
 
