@@ -73,4 +73,4 @@ If you feel that the internal db can be structured in a better way, please put t
 
 ## Taking this forward
 
-A follow-on project would be creating a GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed. [Here is an album of some mockups](http://imgur.com/a/CQyeU) created by Nikhil.
+A follow-on project would be creating a GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed. [Here is an album of some mockups](http://imgur.com/a/CQyeU) created by Nikhil, and here is [a full presentation on it](https://docs.google.com/presentation/d/1FuLHS84uHuxQEsEquiWxcuiUdkv7Z8l29ImsYay5SHc/pub?start=false&loop=true&delayms=30000) he had made earlier, before the Pune Open Data Portal had released this bus data.
