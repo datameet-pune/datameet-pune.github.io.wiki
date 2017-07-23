@@ -6,7 +6,7 @@ Given two sets of tabular data (left, and right) and a common column specified, 
 
 ### Use case scenario
 * An NGO has a table of 1000+ village names from their on-field survey, with taluka (sub-district) and district column and other information regarding their survey.
-* To take their work forward, they want to link this with census data and map data and so need to find the 2011 census code for each village. 
+* To take their work forward, they have to link this with census data and map data and so need to find the 2011 census code for each village. 
 * The village names they have differ in spelling from their names in census records. 
 * There are some villages having same name, belonging to different talukas. So there is risk of matching the wrong villages having same name but being in different talukas. Just matching the village name fields won't do.. the user needs to review the other column values too for the proposed matching row to choose the right match.
 * The village census data for Maharashtra is 44000+ entries long and so filtering it down to district/taluka level when doing the matching is an obvious necessity.
