@@ -59,3 +59,8 @@ We'll be using this space to document the projects we do.
 * GIF Maker : <http://gifmaker.me/>
 * Quick online map maker : <http://www.arcgis.com/>
 * Online test and showcase javascript code : <http://jsfiddle.net>
+
+## Useful software
+
+* Tabula
+* OpenRefine
