@@ -29,6 +29,7 @@ Check out these tasks, and email Nikhil if you want to take up
 * MH Villages mapping : geo-referencing / map-warping taluka pdfs from MRSAC to web-map and comparing with shapefile to detect anomalies, missing villages etc. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
 * MH Villages mapping : tracking shapes with repeating village codes, comparing with taluka PDFs and deciding if they are to be merged, assigned different codes etc [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
 * MH Villages mapping : tracking shapes with blank village codes, comparing with taluka PDFs to figure out if they belong anywhere [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
+* MH Villages mapping : Map MLA constituencies to villages, so that in the metadata of every village we can find which constituency it is and then find who is the MLA etc. Publish this census code to constituency lookup table separately. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
 
 ----
 
@@ -42,3 +43,6 @@ Check out these tasks, and email Nikhil if you want to take up
 * MSRTC data: find lat-long of bus stops/stands [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/MSRTC-data) : automating this, using address lookup, census lookup, matching with MH Villages data etc.
 * MSRTC routes, timetables : Explore ways to gather this data.
 
+Plenty of tasks to go around! There's more that will be added soon! Pick a task and contact Nikhil to get started! You might have to be added as editor to a spreadsheet etc.
+
+**Note:** We expect the interns to maintain detailed logs of the steps they do in the tasks they take up, and take screenshots of the most important steps. These would be added to the wiki, either directly by the intern, or they can make a repo of their own and add to their wiki and we'll merge it in once they're done. Github markdown syntax is damn easy and super-cool and we expect interns to learn and get acquainted with it.
