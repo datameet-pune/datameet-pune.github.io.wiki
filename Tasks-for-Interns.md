@@ -52,3 +52,9 @@ Plenty of tasks to go around! There's more that will be added soon!
 * Create your free account on github if you don't already have one.
 * Create a free account on <http://imgur.com> if you don't already have one. This will be where you upload all your screenshots. On uploading, you'll get a `Direct Link` URL which you'll embed in your work log.
 * Join the datameet slack network. It's linked on the home page. Over there (#pune channel) you can post which task you're taking up, whenever you're ready to get started.
+
+## Support structure
+* Stuck somewhere? Post it here: <https://github.com/datameet-pune/datameet-pune.github.io/issues>. It doesn't have to be about code, it can be as simple as "can you help me sort this table properly". We're all here to learn and this internship has people from different backgrounds with different skill levels in different skills. By doing this we can make it possible for peers and even strangers on the web to help us.
+* Use the datameet slack network, #pune channel to post queries and discuss things. Heck, start an issue and post its link on the slack channel.
+* You can also join the whatsapp group (see home page for joining link) and chat there. But please keep it short over there and strictly no forwards.
+* There are many volunteers in our network who can guide you in specific matters.
