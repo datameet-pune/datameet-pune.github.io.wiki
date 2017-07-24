@@ -16,3 +16,8 @@ We encountered this situation in the [[Water Cup 2017 participating villages]] p
 ### References
 * <https://www.tools4noobs.com/online_tools/string_similarity/>
 * <https://asecuritysite.com/forensics/simstring>
+* <https://github.com/EdwardMGonzalez/dldist>
+* <http://crr.ugent.be/programs-data/fast-computation-of-average-levenshtein-distances-in-python-including-old20>
+* <https://en.wikipedia.org/wiki/Approximate_string_matching>
+* <http://ieeexplore.ieee.org/document/5360098/?reload=true>
+* some search strings: "bulk string matching", "levenshtein command line".. suggest more!
