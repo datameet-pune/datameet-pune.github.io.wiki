@@ -14,7 +14,7 @@ Check out these tasks, and email Nikhil if you want to take up
 ----
 
 ### R, database operations, data analysis, data visualization related
-* Check out Datazar and similar online platforms for loading data and performing R tasks collaboratively online.
+* Check out Datazar and similar online platforms for loading data and performing R tasks collaboratively online, find limitations of free accounts, report back to group.
 * Separate routes data into BRTS-side and nonBRTS-side [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Project%3A-Bus-stops-database#24-separating-the-routes-data-brts-side)
 * Pune Budget data: Load into a database and create queries, views. 2017-18 is to be cleaned but 2016-17 data is ready for databasing. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Budget-data)
 * Pune Budget data: Check out standard formats shared by folks at Open Budgets India portal and create queries to adapt our data to that. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Budget-data)
