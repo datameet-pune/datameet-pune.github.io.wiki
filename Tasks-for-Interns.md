@@ -1,6 +1,6 @@
-Check out these tasks, and inform Nikhil on nikhil.js (at) gmail.com when you're ready to take up a task.
+Check out these tasks, and alert the group on the [#pune slack channel](https://datameet.slack.com/messages/C07LJMYCX/)  when you're ready to take up a task. You might need to be added to a spreadsheet or similar in some tasks so contact Nikhil for that.
 
-### Non skill specific / excel operations
+### Not skill-specific / tabular operations
 
 * PMPML data: Assign UID to BRTS stops and nonBRTS stops [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Project%3A-Bus-stops-database#23-assigning-a-uid-to-brts-stops-and-non-brts-stops-lists)
 * Study and Analysis of GTFS specification (global standard for public transport data) [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Project%3A-GTFS-feed-creation#1-gtfs-reference-static)
@@ -43,6 +43,6 @@ Check out these tasks, and inform Nikhil on nikhil.js (at) gmail.com when you're
 * MSRTC data: find lat-long of bus stops/stands [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/MSRTC-data) : automating this, using address lookup, census lookup, matching with MH Villages data etc.
 * MSRTC routes, timetables : Explore ways to gather this data.
 
-Plenty of tasks to go around! There's more that will be added soon! Pick a task and contact Nikhil to get started! You might have to be added as editor to a spreadsheet etc.
+Plenty of tasks to go around! There's more that will be added soon!
 
 **Note:** We expect the interns to maintain detailed logs of the steps they do in the tasks they take up, and take screenshots of the most important steps. These would be added to the wiki, either directly by the intern, or they can make a repo of their own and add to their wiki and we'll merge it in once they're done. Github markdown syntax is damn easy and super-cool and we expect interns to learn and get acquainted with it.
