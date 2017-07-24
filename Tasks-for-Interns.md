@@ -1,15 +1,33 @@
 Check out these tasks, and email Nikhil if you want to take up 
 
-### Non skill specific
+### Non skill specific / excel operations
 
 * Assign UID to BRTS stops and nonBRTS stops [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Project%3A-Bus-stops-database#23-assigning-a-uid-to-brts-stops-and-non-brts-stops-lists)
 * Study and Analysis of GTFS specification (global standard for public transport data) [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Project%3A-GTFS-feed-creation#1-gtfs-reference-static)
 * Pune Development Plan maps warping [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Development-Plan)
+* MSRTC data: find lat-long of bus stops/stands [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/MSRTC-data)
+* Data gathering for various topics where official datasets aren't publicly available and we can work on organically building them up. Example: urban farms, organic/zbnf farms, tree plantation sites, public schools. (For some, there may be NGOs / volunteer groups already working on them and we could liaise with them)
+* Pune Budget 2017-18 data : curating the published excel data, bringing it to a flat standard tabular structure form [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Budget-data)
+* Pune elections and wards data: Transcribing ward-wise admin, zone data from image shared by PMC and adding into the tables made. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Wards%2C-Elections)
+* Pune elections and wards data : gathering photos and other info of elected corporators.  [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Wards%2C-Elections)
 
 ----
 
-### R, data operations related
+### R, database operations related
+* Check out Datazar and similar online platforms for loading data and performing R tasks collaboratively online.
 * Separate routes data into BRTS-side and nonBRTS-side [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Project%3A-Bus-stops-database#24-separating-the-routes-data-brts-side)
+* Pune Budget data: Load into a database and create queries, views. 2017-18 is to be cleaned but 2016-17 data is ready for databasing. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Budget-data)
+* Pune Budget data: Check out standard formats shared by folks at Open Budgets India portal and create queries to adapt our data to that. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Budget-data)
+* MH Villages mapping : finding district-wise, taluka-wise village counts etc from shapefile metadata and census data and comparing them, flagging differences  [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
+* MSRTC data: find and publish statistics of bus stops by taluka, district etc [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/MSRTC-data)
+
+----
+
+### GIS related
+* PMPML data : Mapping routes, calculating distance between consecutive stops from lat-long and flagging any routes where this distance is too great or it looks buggy on the map.
+* MH Villages mapping : geo-referencing / map-warping taluka pdfs from MRSAC to web-map and comparing with shapefile to detect anomalies, missing villages etc. [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
+* MH Villages mapping : tracking shapes with repeating village codes, comparing with taluka PDFs and deciding if they are to be merged, assigned different codes etc [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
+* MH Villages mapping : tracking shapes with blank village codes, comparing with taluka PDFs to figure out if they belong anywhere [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Maharashtra-Villages-mapping)
 
 ----
 
@@ -19,7 +37,7 @@ Check out these tasks, and email Nikhil if you want to take up
 
 ----
 
-### Places where we still have to figure things out
-* MSRTC data: find lat-long of bus stops/stands [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/MSRTC-data)
-
+### Places where things are not clear yet and there's scope to figure things out
+* MSRTC data: find lat-long of bus stops/stands [see here](https://github.com/datameet-pune/datameet-pune.github.io/wiki/MSRTC-data) : automating this, using address lookup, census lookup, matching with MH Villages data etc.
+* MSRTC routes, timetables : Explore ways to gather this data.
 
