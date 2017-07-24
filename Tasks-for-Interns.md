@@ -1,4 +1,4 @@
-Check out these tasks, and email Nikhil if you want to take up 
+Check out these tasks, and inform Nikhil on nikhil.js (at) gmail.com when you're ready to take up a task.
 
 ### Non skill specific / excel operations
 
