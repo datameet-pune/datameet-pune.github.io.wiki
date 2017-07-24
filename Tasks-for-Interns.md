@@ -51,3 +51,4 @@ Plenty of tasks to go around! There's more that will be added soon!
 * Github markdown syntax is damn easy and super-cool and we expect interns to learn and get acquainted with it as they log their progress.
 * Create your free account on github if you don't already have one.
 * Create a free account on <http://imgur.com> if you don't already have one. This will be where you upload all your screenshots. On uploading, you'll get a `Direct Link` URL which you'll embed in your work log.
+* Join the datameet slack network. It's linked on the home page. Over there (#pune channel) you can post which task you're taking up, whenever you're ready to get started.
