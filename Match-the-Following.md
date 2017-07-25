@@ -22,3 +22,28 @@ We encountered this situation in the [[Water Cup 2017 participating villages]] p
 * <http://ieeexplore.ieee.org/document/5360098/?reload=true>
 * <http://www.mlsec.org/harry/>
 * some search strings: "bulk string matching", "levenshtein command line".. suggest more!
+
+### Concept diagram:
+
+![image](http://i.imgur.com/vcISa8n.jpg)
+
+----
+
+![image](http://i.imgur.com/au6NPtV.jpg)
+
+----
+
+![image](http://i.imgur.com/tcm7IkM.jpg)
+
+----
+
+![image](http://i.imgur.com/fzmILDs.jpg)
+
+----
+
+![image](http://i.imgur.com/RC8b5Qz.jpg)
+
+----
+
+![image](http://i.imgur.com/YChkJLV.jpg)
+
