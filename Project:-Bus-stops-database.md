@@ -103,8 +103,8 @@ all routes list : finding duplicates:
 ### 2.3) Assigning a UID to BRTS stops and non-BRTS stops lists
 
 * Since we already have a unique stops listing here, let's assign a UID to these.
-* Open the spreadsheet, go to BRTS worsheet. 
-* If you're a member of this project, the team lead would have given you editor access.
+* [Open the spreadsheet](https://drive.google.com/open?id=1akjl1ntbA3NcUkxCMoCp_3CZ8MoAwV65xqOPAIh_g3I), go to BRTS worsheet. 
+* If you're a member of this project, the team lead would have given you editor access to this google spreadsheet.
 * Create a column called "UID" if it is not already made.
 * Assign each stop a UID. See the recommendations below.
 * Do the same for the non-BRTS stops list too.
@@ -145,4 +145,3 @@ ie, get the routes back together: BRTS side, nonBRTS side, outliers. We will now
 
 ## Other
 Old doc: [Project working log : Pmpml bus stops](https://docs.google.com/document/d/12hRma83L1eHpVM7LV-e9MKhnbbCzpEJe5YISKs5eJmY/edit?usp=sharing)
-
