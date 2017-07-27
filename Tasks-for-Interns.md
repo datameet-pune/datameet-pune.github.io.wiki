@@ -50,17 +50,17 @@ Plenty of tasks to go around! There's more that will be added soon!
 ----
 
 ## Some things to take care of first
-* We expect the interns to maintain detailed logs of the steps they do in the tasks they take up, and take screenshots of the most important steps. 
-* This logging will be done on the intern's own github repo or gist and we'll merge it into the main wiki here once they're done. In case of a team working together, fix one place where you'll be documenting together. (Can make a repo and add collaborators)
-* Github markdown syntax is damn easy and super-cool and we expect interns to learn and get acquainted with it as they log their progress. There are also tools for converting from word to markdown. For offline editors, check out [Remarkable](https://remarkableapp.github.io).
 * Create your free account on github if you don't already have one.
+* We expect the interns to maintain detailed logs of the steps they do in the tasks they take up, and take screenshots of the most important steps. 
+* This logging will be done on **[this repo we've set up for the interns](https://github.com/datameet-pune/interns)** where they will have edit access. We'll leave it to you guys to sort out what goes where. You can start by going to the wiki and making a page for yourself. In case of a team working together, they need only have one document of the task.
+* Github markdown syntax is damn easy and super-cool and we expect interns to learn and get acquainted with it as they log their progress. There are also tools for converting from word to markdown. For offline editors, check out [Remarkable](https://remarkableapp.github.io).
 * Create a free account on <http://imgur.com> if you don't already have one. This will be where you upload all your screenshots. On uploading, you'll get a `Direct Link` URL which you'll embed in your work log.
 * Join the datameet slack network. It's linked on the home page. Over there (#pune channel) you can post which task you're taking up, whenever you're ready to get started.
 
 ----
 
 ## Support structure
-* Stuck somewhere? Post it here: <https://github.com/datameet-pune/datameet-pune.github.io/issues>. It doesn't have to be about code, it can be as simple as "can you help me sort this table properly". We're all here to learn and this internship has people from different backgrounds with different skill levels in different skills. By doing this we can make it possible for peers and even strangers on the web to help us.
+* Stuck somewhere? Post it here: <https://github.com/datameet-pune/interns/issues>. It doesn't have to be about code, it can be as simple as "can you help me sort this table properly". We're all here to learn and this internship has people from different backgrounds and a variety of skillsets. By using the open forum space, we can make it possible for peers and even strangers on the web to help us.
 * Use the datameet slack network, #pune channel to post queries and discuss things. Heck, start an issue and post its link on the slack channel.
 * You can also join the whatsapp group (see home page for joining link) and chat there. But please keep it short over there and strictly no forwards.
-* There are many volunteers in our network who can guide you in specific matters.
+* There are many volunteers in our network who can guide you in specific matters. Reach out.
