@@ -1,3 +1,5 @@
+**Update:** Repo for interns (with full write access) created, **[click here](https://github.com/datameet-pune/interns)** to check out your virtual office!
+
 Check out these tasks, and alert the group on the [#pune slack channel](https://datameet.slack.com/messages/C07LJMYCX/)  when you're ready to take up a task. You might need to be added to a spreadsheet or similar in some tasks so contact Nikhil for that.
 
 ### Not skill-specific / tabular operations
