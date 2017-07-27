@@ -64,3 +64,5 @@ Plenty of tasks to go around! There's more that will be added soon!
 * Use the datameet slack network, #pune channel to post queries and discuss things. Heck, start an issue and post its link on the slack channel.
 * You can also join the whatsapp group (see home page for joining link) and chat there. But please keep it short over there and strictly no forwards.
 * There are many volunteers in our network who can guide you in specific matters. Reach out.
+
+**PS:** Are you new here? Please see our **[home page](https://datameet-pune.github.io/)** and the **[call for internships page](https://datameet-pune.github.io/internship) to know what this is all about.
