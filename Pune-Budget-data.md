@@ -3,7 +3,7 @@
 
 ### 2017-18 Budget
 * [[Pune Budget 2017-18 : table columns description]] : see this to learn about the budget document's original structure
-* [template for filling in 2017-18 budget data] : simplified, flat column structure from original, maintaining the columns ordering of each sheet so that copy-paste etc is quicker. Alternatively, if using DB, can use this to generate the tables.
+* [template for filling in 2017-18 budget data](https://drive.google.com/open?id=11gsRfxL1tJMOsoT_Fl6QPXBhVsCCk3vLBZMGmWNIwo8) : simplified, flat column structure from original, maintaining the columns ordering of each sheet so that copy-paste etc is quicker. Alternatively, if using DB, can use this to generate the tables.
 
 ### Brainstorming: What we can do
 
