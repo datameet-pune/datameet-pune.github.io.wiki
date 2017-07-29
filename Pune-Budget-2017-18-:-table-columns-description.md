@@ -68,8 +68,7 @@ I | actual expenditure till 31 march 2016 |
 J | 2016-17 budgeted | 
 K | 2016-17 budgeted : कर्जातून तरतूद | 
 L | 2017-18 : कर्जातून | 
-M | 2017-18 :महसूल निधी व 
-इतर निधी | 
+M | 2017-18 :महसूल निधी व इतर निधी | 
 N | 2017-18 SC budgeted | 
 O | project budget | 
 
@@ -99,8 +98,7 @@ I | actual expenditure till 31 march 2015 |
 J | 2015-16 actual exp | 
 K | 2016-17 budgeted | 
 L | 2017-18 : कर्जातून | 
-M | 2017-18 :महसूल निधी व 
-इतर निधी | 
+M | 2017-18 :महसूल निधी व इतर निधी | 
 N | 2017-18 SC budgeted | 
 O | शेरा | 
 
@@ -133,7 +131,7 @@ G | 2017-18 SC budgeted |
 ### SMRY1718, CitizensNonPlan1718, CitizensPlan1718
 column | title |  description
 -- | -- | --
-\A | code | 
+A | code | 
 B | ward | 
 C | filler | 
 D | work | 
