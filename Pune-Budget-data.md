@@ -1,7 +1,10 @@
 * Budget 2017-18 released in excel format: <http://www.punecorporation.org/en/budget-2017-2018>
 * See [work done](http://ourpuneourbudget.in/) on 2016-17 budget (data curation, visualization)
 
-### What we can do
+### 2017-18 Budget
+* [[Pune Budget 2017-18 : table columns description]] : see this to learn about the budget document's original structure
+
+### Brainstorming: What we can do
 
 * Curate the 2017-18 data to bring it to a unified flat structure (similar work was done by Nikhil for 2016-17 budget)
 * Put the budget data online in a searchable table, similar to what [Ravikant did with Water Cup Villages data](http://bricks.curioussouls.in/watercup/).
