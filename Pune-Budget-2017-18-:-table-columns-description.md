@@ -28,7 +28,7 @@ CitizensNonPlan1718
 CitizensPlan1718
 
 
-##Expenditures
+## Expenditures
 
 ### A_Revenue_Expenditure, A_DPDC_Machinery_Tree, C_Revenue_Expenditure
 column | title |  description
