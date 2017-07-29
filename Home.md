@@ -64,6 +64,7 @@ Projects listing:
 * GIF Maker : <http://gifmaker.me/>
 * Quick online map maker : <http://www.arcgis.com/>
 * Online test and showcase javascript code : <http://jsfiddle.net>
+* Code for putting the "fork me on github" ribbon on your project : <https://github.com/blog/273-github-ribbons>
 
 ## Useful software
 
