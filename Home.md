@@ -68,5 +68,5 @@ Projects listing:
 
 ## Useful software
 
-* Tabula
-* OpenRefine
+* Tabula : <http://tabula.technology/> : Extract tabular data from PDF
+* OpenRefine : <http://openrefine.org/> : Software to clean, refine messy data. Esp good for fixing spelling differences.
