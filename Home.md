@@ -49,8 +49,6 @@ Projects listing:
 
 #### [[Find shape from lat-long]]
 
-#### [[Quick locations mapper]] (for using in PMPML stops collating)
-
 ----
 
 
