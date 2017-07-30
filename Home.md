@@ -67,6 +67,7 @@ Projects listing:
 * Code for putting the "fork me on github" ribbon on your project : <https://github.com/blog/273-github-ribbons>
 * Calculate distance between two lat-long points: <http://www.movable-type.co.uk/scripts/latlong.html>
 * Find lat-long of a point on google map: <http://www.latlong.net/>
+* Quickly map rows from a table with lat-long data, geocode addresses etc: <https://www.easymapmaker.com/> , <http://www.hamstermap.com>
 
 ## Useful software
 
