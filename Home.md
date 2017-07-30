@@ -49,6 +49,8 @@ Projects listing:
 
 #### [[Find shape from lat-long]]
 
+#### [[Quick locations mapper]] (for using in PMPML stops collating)
+
 ----
 
 
@@ -65,6 +67,8 @@ Projects listing:
 * Quick online map maker : <http://www.arcgis.com/>
 * Online test and showcase javascript code : <http://jsfiddle.net>
 * Code for putting the "fork me on github" ribbon on your project : <https://github.com/blog/273-github-ribbons>
+* Calculate distance between two lat-long points: <http://www.movable-type.co.uk/scripts/latlong.html>
+* Find lat-long of a point on google map: <http://www.latlong.net/>
 
 ## Useful software
 
