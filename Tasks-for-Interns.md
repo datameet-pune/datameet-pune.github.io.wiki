@@ -2,7 +2,6 @@
 
 Check out these tasks, and alert the group on the [#pune slack channel](https://datameet.slack.com/messages/C07LJMYCX/)  when you're ready to take up a task. You might need to be added to a spreadsheet or similar in some tasks so contact Nikhil for that.
 
-
 ### Data Wrangling, data gathering related
 
 project | task | link
@@ -63,8 +62,13 @@ Misc | Data gathering for various topics where official datasets aren't publicly
 MSRTC | find lat-long of bus stops/stands. Automating this, using address lookup, census lookup, matching with MH Villages data etc. | [link](https://github.com/datameet-pune/datameet-pune.github.io/wiki/MSRTC-data)
 MSRTC | Explore ways to gather routes, timetables data
 
+### Note 1: Minimum committment
+While you can take up any of the things here, or come up with tasks yourself, as part of this internship there is a minimum 1hr/week you will have to spend on any of the basic data cleaning, curating related tasks mentioned in the first table in this page.
 
-Plenty of tasks to go around! There's more that will be added soon!
+### Note 2: Method-agnostic
+Our starting point is from real world data rather than from some academic discipline; and to get the work done we're agnostic about exactly which way to do it. For example, we care more about getting the city's bus stops and routes data properly managed than about doing it exclusively through R or MySQL or JSON or excel etc. In our work with this kind of data, we have observed time and again that projects require working in interdisciplinary ways (and you can see that above). So in a way one can say we have an object-oriented instead of procedural approach.
+
+We'll leave it to you to figure out for yourself which project/task matches the methodology you want to work on, or you can take any topic and take it forward in your chosen methodology yourself. But it might also be beneficial for you to work outside of your predefined subject area in the course of this internship and focus instead on the social subject like public transit, water, public finances etc. There's many paths to the mountain-top!
 
 ----
 
@@ -85,3 +89,4 @@ Plenty of tasks to go around! There's more that will be added soon!
 * There are many volunteers in our network who can guide you in specific matters. Reach out.
 
 **PS:** Are you new here? Please see our **[home page](https://datameet-pune.github.io/)** and the **[call for internships page](https://datameet-pune.github.io/internship)** to know what this is all about.
+
