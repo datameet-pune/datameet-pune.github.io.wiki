@@ -13,4 +13,4 @@
 * Polling booth locations for 2017 municipal election
 
 ### Quick Tasks
-* Transcribe and merge the data in this image into [this csv]() : Image having Pune zones and ward office wise distribution of new 2017 wards: [Click here](http://i.imgur.com/2LOkP1N.jpg)
+* Transcribe and merge the data in this image into [this csv](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/2017-22%20Pune%20wards%20corporators%20info.csv) : Image having Pune zones and ward office wise distribution of new 2017 wards: [Click here](http://i.imgur.com/2LOkP1N.jpg)
