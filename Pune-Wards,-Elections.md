@@ -7,8 +7,9 @@
 * Image having Pune zones and ward office wise distribution of new 2017 wards: [Click here](http://i.imgur.com/2LOkP1N.jpg)
 
 ### Data wanted: 
-* Centroid or main chowk etc lat-long location of each ward, to have point-locations of wards
-* 2017-22 elected corporators details, photos
+* Centroid or main chowk etc lat-long location of each ward, to have point-locations of wards (for use in some kinds of visualizations that can't work with polygons)
+* 2017-22 elected corporators details
+* 2017-22 elected corporators photos
 * Admin ward allocation of the new 41 wards >> have to transcribe the image linked above and integrate it into the CSV and map data
 * Polling booth locations for 2017 municipal election
 
