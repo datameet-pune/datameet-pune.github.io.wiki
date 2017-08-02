@@ -11,3 +11,6 @@
 * 2017-22 elected corporators details, photos
 * Admin ward allocation of the new 41 wards >> have to transcribe the image linked above and integrate it into the CSV and map data
 * Polling booth locations for 2017 municipal election
+
+### Quick Tasks
+* Transcribe and merge the data in this image into [this csv]() : Image having Pune zones and ward office wise distribution of new 2017 wards: [Click here](http://i.imgur.com/2LOkP1N.jpg)
