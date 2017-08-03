@@ -39,7 +39,7 @@ this is owing to the converted json being ordered in such a way. The JSON is cre
 ```
 {
   "1999.01": {
-    "10": 0,
+    "10": 0, >> starting from 10th instead of 1st
     "11": 0,
     "12": 0,
     "13": 0,
@@ -61,7 +61,7 @@ this is owing to the converted json being ordered in such a way. The JSON is cre
     "29": 0,
     "30": 0,
     "31": 0,
-    "01": 0,
+    "01": 0, >> 1st, 2nd etc start after last date of month
     "02": 0,
     "03": 0,
 ...
