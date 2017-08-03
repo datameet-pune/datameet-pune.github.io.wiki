@@ -11,11 +11,14 @@ While the tool is almost accomplishing the task of unpivoting, there's a bug. It
 
 Sample column structure:
 
-xx | 01 | 02 | .. | 09 | 10 | 11 | ..
---|--|--|--|--|--|--|--
-1999.01 | x | x | .. | x | x | x | ..
+xx | 01 | 02 | .. | 09 | 10 | 11 | .. | 28 | 29 | 30 | 31
+--|--|--|--|--|--|--|--|--|--|--|--
+1999.01 | x | x | .. | x | x | x | .. | x | x | x | x
+1999.02 | y | y | .. | y | y | y | .. | y | | |
 
-This is converted into a "JSON Dictionary" format using a fork of a tool found on the web called "Mr.Data Converter". Nikhil had to make a fork and alter the original project so that it doesn't set blank cells (ie, data unavailable) as ```0``` value which was distorting the data where there are genuine zero's in other cells and they should not be mixed up with null entries.
+This is converted into a "JSON Dictionary" format using a fork of a tool found on the web called "Mr.Data Converter". 
+
+> Side note: Nikhil had to make a fork of "Mr.Data Converter" and alter so that it doesn't set blank cells (ie, data unavailable, like rainfall for 29th to 31st of Feb) as ```0``` value which was distorting the data where there are genuine zero's in other cells and they should not be mixed up with null entries.
 
 ```
 {
