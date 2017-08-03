@@ -55,7 +55,7 @@ For creating apps/scripts/tools (across topics)
 ----
 
 
-## Useful tools online
+## Useful tools, resources online
 
 * Venny : online Venn diagram generator <http://bioinfogp.cnb.csic.es/tools/venny/>
 * Diff checker : <https://www.diffchecker.com/diff>
@@ -71,6 +71,7 @@ For creating apps/scripts/tools (across topics)
 * Calculate distance between two lat-long points: <http://www.movable-type.co.uk/scripts/latlong.html>
 * Find lat-long of a point on google map: <http://www.latlong.net/>
 * Quickly map rows from a table with lat-long data, geocode addresses etc: <https://www.easymapmaker.com/> , <http://www.hamstermap.com>
+* Python scripts on the web: <http://www.skulpt.org/>
 
 ## Useful software
 
