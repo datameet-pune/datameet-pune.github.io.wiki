@@ -1,3 +1,5 @@
+![unpivot diagram](http://i.imgur.com/6nwUcKp.jpg)
+
 ### Check this out first
 * <https://answerquest.github.io/table-unpivot/>
 * <https://github.com/answerquest/table-unpivot>
