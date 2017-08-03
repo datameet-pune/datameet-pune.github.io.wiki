@@ -50,7 +50,12 @@ For creating apps/scripts/tools (across topics)
 
 #### [[Table Un-Pivot]]
 
-#### [[Find shape from lat-long]]
+#### [[Find shape from lat-long, web-based]]
+
+#### [[Budget data visualizer]]
+
+#### Make python scripts work on the web
+like seen here: <http://www.skulpt.org/>
 
 ----
 
