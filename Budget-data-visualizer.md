@@ -11,5 +11,8 @@ Disk Usage Analyzer (Ubuntu)<br>
 ### Sample Data
 <https://codebeautify.org/jsonviewer/cbec1dfa>
 
-### Links
+### Challenge
+Do it with more than one numerical data field. Example: different years' expenditures.
+
+### Links 
 * <http://ourpuneourbudget.in/files/pune-budget-viz-2.html> Created by Nikhil for 2016-17 budget data
