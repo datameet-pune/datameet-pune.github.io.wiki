@@ -39,13 +39,16 @@ Projects listing:
 
 ----
 
-## Projects for creating apps/scripts/tools (across topics)
+## Programming Projects
+For creating apps/scripts/tools (across topics)
 
 #### [[Crowdsourcing Map-based data]]
 
 #### [[DIY Map Choropleth Plotter]]
 
 #### [[Match the Following]]
+
+#### [[Table Un-Pivot]]
 
 #### [[Find shape from lat-long]]
 
