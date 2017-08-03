@@ -53,7 +53,7 @@ And then the output becomes like:
 
 This is owing to the converted json being ordered in such a way.
 
-But we want it to NOT do ANY ordering at all. The initial tabular data we started with.. the order must be maintained precisely in that way.
+But we want it to NOT do ANY ordering at all. The initial tabular data we started with.. the order must be maintained precisely in that way. **Columns must not be re-arranged** in the conversion process.
 
 So, your mission, should you choose to accept it:
 
