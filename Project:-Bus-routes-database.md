@@ -13,6 +13,7 @@ This project can begin once the [[Bus stops database|Project: Bus stops database
 * Routes listing with each bus stop having a UID, prepared in the [[Bus stops database|Project: Bus stops database]] project
 * [Route wise Time Table of PMPML Buses](http://opendata.punecorporation.org/Citizen/CitizenDatasets/Index?categoryId=15&dsId=111&search=route) published on Pune Open Data portal
 * [BRT & Non BRT Route Details & Bus Stop LatLong](http://opendata.punecorporation.org/Citizen/CitizenDatasets/Index?categoryId=15&dsId=112&search=route)
+* Another option: Might want to scrape from here: <http://pmpml.org/regular-service/>
 
 ### Analysis
 
