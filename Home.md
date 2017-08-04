@@ -78,9 +78,10 @@ like seen here: <http://www.skulpt.org/>
 * Quickly map rows from a table with lat-long data, geocode addresses etc: <https://www.easymapmaker.com/> , <http://www.hamstermap.com>
 * Python scripts on the web: <http://www.skulpt.org/>
 * JSON viewer and a good place to host and show jsons online: <https://codebeautify.org/jsonviewer/>
-* Trinket : write, share, run Python and other code online <https://trinket.io/>
 
-## Useful software
+## Useful software, online platforms
 
 * Tabula : <http://tabula.technology/> : Extract tabular data from PDF
 * OpenRefine : <http://openrefine.org/> : Software to clean, refine messy data. Esp good for fixing spelling differences.
+* Shiny in R : Create web-based interactive visualizations directly from R, without needing javascript/html coding : <https://shiny.rstudio.com/>, Check out the gallery: <https://shiny.rstudio.com/gallery/>, host online: <https://www.shinyapps.io/>
+* Trinket : write, share, run Python and other code online <https://trinket.io/>
