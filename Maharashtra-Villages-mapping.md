@@ -15,7 +15,7 @@
 * [Choropleth visualization of census data for MH villages](https://bnamita.github.io/Village_Mapping_v2/) created by Namita B :: [project on github](https://github.com/bnamita/Village_Mapping_v2/tree/master)
 * [upload-your-own-csv version](https://github.com/bnamita/Village_Mapping_v2/tree/Upload-own-csv)
 
-### Related
+### Related projects
 * [IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
 
 ### Version numbers explanation
@@ -24,3 +24,9 @@
 * v2.2 (deprecated): This was an attempt to get around the challenge of repeating village codes and blanks through QGIS's dissolve function. But it distorted the whole shapefile too much, so we abandoned this one.
 * v2W1: made for use in web interface. New columns added to have a unique, non-blank field for indexing. Also, some initially detected obvious errors were fixed (tracked in tracking sheet)
 * v2W2: Optimized v2W1 to smaller size by using the simplify feature on mapshaper.org. (zipped shapefile is 32mb; was 122mb earlier)
+
+### Links
+* <http://www.mrsac.gov.in> MRSAC : Maharashtra Remote Sensing Applications Centre
+* [MRSAC Geo-referencing of Village Map Project (GVMP)](http://mrsac.gov.in/en/projects/high-resolution-data-base-mapping/geo-referencing-village-map-project-gvmp) : this is probably where the MH Villages shapefile has come from.
+* [MRSAC: Taluka maps](http://www.mrsac.gov.in/en/taluka-maps) : PDFs of talukas, with the village boundaries and names. These can be taken as official/benchmark source to compare the MH Villages shapefile's village and taluka boundaries with, and to detect missing villages, clarify boundaries etc.
+
