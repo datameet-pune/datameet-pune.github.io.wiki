@@ -1,4 +1,4 @@
-# What kind of data might we gather
+### What kind of data might we gather
 
 Brainstorming:
 
@@ -14,13 +14,15 @@ Brainstorming:
 * create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
 * prices of different items : food, FMCGs, hardware, services etc : tracking it over time
 
-# Project: Tool for Crowdsourcing map based data
+## Project: Tool for Crowdsourcing map based data
 
 ### Aim
 To have a tool/platform using which we can collect (and share as we're collecting) map-based data for any topic.
 
 > Q. Why not use Openstreetmap?
 > <br>A. Because the data we want to collect may be map-based, but not cartographic or appropriate for putting on a general-purpose map. Example: Rent prices
+
+----
 
 ### Links:
 
@@ -42,6 +44,9 @@ Theory. No code. :<
 
 <https://gis.stackexchange.com/a/19662/44746>
 <br>Answer on stackexchange on using <https://opendata.socrata.com> , example of a map with a submission form.
+
+<https://www.ushahidi.com>
+<br>Ushahidi, a map-based crowdsourcing platform.
 
 ### Resources for custom web form submitting to google former
 * Search "custom web form submit to a google form"
