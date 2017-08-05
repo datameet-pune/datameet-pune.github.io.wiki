@@ -85,4 +85,4 @@ like seen here: <http://www.skulpt.org/>
 * OpenRefine : <http://openrefine.org/> : Software to clean, refine messy data. Esp good for fixing spelling differences.
 * Shiny in R : Create web-based interactive visualizations directly from R, without needing javascript/html coding : <https://shiny.rstudio.com/>, Check out the gallery: <https://shiny.rstudio.com/gallery/>, host online: <https://www.shinyapps.io/>
 * Trinket : write, share, run Python and other code online <https://trinket.io/>
-* Jupyter Notebook : an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text. <http://jupyter.org/>
+* Jupyter Notebook : an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text. <http://jupyter.org/>. Check out [an example](https://github.com/sayalidzambre/CaseStudy/blob/master/india-rain-fall/India_rainfall_Analysis.ipynb)
