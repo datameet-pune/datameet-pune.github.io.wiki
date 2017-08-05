@@ -32,7 +32,8 @@ To have a tool/platform using which we can collect (and share as we're collectin
 * [VGI (volunteered geographic information) and crowdsourced data collection](https://www.e-education.psu.edu/geog585/node/737): Theory. No code. :<
 * <https://gis.stackexchange.com/a/19662/44746> : Answer on stackexchange on using <https://opendata.socrata.com> , example of a map with a submission form.
 * <https://www.ushahidi.com> : Ushahidi, a map-based crowdsourcing platform.
-* [Conversation on DataMeet mailing list about consolidating different kinds of data](https://groups.google.com/forum/#!searchin/datameet/rainfall$20data|sort:relevance/datameet/0HP-coeHpCA/-M8lD2sq6WkJ)
+* Conversation on DataMeet mailing list about [Consolidating different kinds of data](https://groups.google.com/forum/#!searchin/datameet/rainfall$20data|sort:relevance/datameet/0HP-coeHpCA/-M8lD2sq6WkJ)
+* Conversation on DataMeet mailing list about [Met Data Archive for India - Proposal for a Data Portal](https://groups.google.com/forum/#!searchin/datameet/rainfall$20data%7Csort:relevance/datameet/aBNIqLjrIWM/dG73Q3h5CwAJ)
 
 ### Resources for custom web form submitting to google former
 * Search "custom web form submit to a google form"
