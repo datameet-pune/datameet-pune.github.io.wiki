@@ -15,6 +15,13 @@
 * [Choropleth visualization of census data for MH villages](https://bnamita.github.io/Village_Mapping_v2/) created by Namita B :: [project on github](https://github.com/bnamita/Village_Mapping_v2/tree/master)
 * [upload-your-own-csv version](https://github.com/bnamita/Village_Mapping_v2/tree/Upload-own-csv)
 
+### Project: Improving the Shapefile
+Taking Census data as the benchmark, we can compare the shapefile data with it and locate discrepancies.
+
+![venn overlap](http://i.imgur.com/jUIkVqB.jpg)
+
+400 villages in census data don't have a corresponding shape, and 616 shapes in shapefile don't have a matching census entry. We can separate out this data and attempt to reconcile it.
+
 ### Related projects
 * [IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
 
