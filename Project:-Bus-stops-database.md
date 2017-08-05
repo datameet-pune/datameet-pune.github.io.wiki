@@ -107,7 +107,8 @@ all routes list : finding duplicates:
 * If you're a member of this project, the team lead would have given you editor access to this google spreadsheet.
 * Create a column called "UID" if it is not already made.
 * Assign each stop a UID. See the recommendations below.
-* Do the same for the non-BRTS stops list too.
+* Do the same for the non-BRTS stops list too. But before doing it, we have to remove the entries from nonBRTS list that are already present in BRTS list. See diagram:<br>
+![Venn BRTS vs nonBRTS](http://i.imgur.com/MHGtcZqm.png)
 
 _Nikhil: Recommending a coding convention we had arrived at earlier : 6 chars, first 5 chars being an acronym of the stop such that a reader can make out which stop it is; and then last char being a serial number in case there are multiple stops at that location.<br>
 example: for Swargate: SWRGT1, SWRGT2 etc.<br>
