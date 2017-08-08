@@ -97,8 +97,6 @@ all routes list : finding duplicates:
 * route 58P-D : both up and down sequences have been mixed up, can be done in next project
 
 
-**----Following steps are yet to do----**
-
 
 ### 2.3) Assigning a UID to BRTS stops and non-BRTS stops lists
 
@@ -106,14 +104,21 @@ all routes list : finding duplicates:
 * [Open the spreadsheet](https://drive.google.com/open?id=1akjl1ntbA3NcUkxCMoCp_3CZ8MoAwV65xqOPAIh_g3I), go to BRTS worsheet. 
 * If you're a member of this project, the team lead would have given you editor access to this google spreadsheet.
 * Create a column called "UID" if it is not already made.
-* Assign each stop a UID. See the recommendations below.
-* Do the same for the non-BRTS stops list too. But before doing it, we have to remove the entries from nonBRTS list that are already present in BRTS list. See diagram:<br>
-![Venn BRTS vs nonBRTS](http://i.imgur.com/MHGtcZqm.png)
-
+* Assign each stop a UID. See the recommendations below.<br>
 _Nikhil: Recommending a coding convention we had arrived at earlier : 6 chars, first 5 chars being an acronym of the stop such that a reader can make out which stop it is; and then last char being a serial number in case there are multiple stops at that location.<br>
 example: for Swargate: SWRGT1, SWRGT2 etc.<br>
 ... this said, feel free to explore and arrive at your own coding convention. I'll recommend to not have just random numbering, rather have some way of coding in the general name of the stop so that when someone is reading these codes they can reasonably identify them. It makes debugging a lot easier._
 
+* 5.8.17: Assigned UIDs for all the BRTS stops.
+
+* Do the same for the non-BRTS stops list too. But before doing it, we have to remove the entries from nonBRTS list that are already present in BRTS list. See diagram:<br>
+![Venn BRTS vs nonBRTS](http://i.imgur.com/MHGtcZqm.png)
+
+* 6.8.17 : Removed entries from nonBRTS stops list that were already in BRTS stops list.
+
+**----Following steps are yet to do----**
+
+* To do: Assign UID to all nonBRTS stops.
 
 ### 2.4) Separating the routes data: BRTS side
 
