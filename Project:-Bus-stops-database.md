@@ -114,7 +114,9 @@ example: for Swargate: SWRGT1, SWRGT2 etc.<br>
 * Do the same for the non-BRTS stops list too. But before doing it, we have to remove the entries from nonBRTS list that are already present in BRTS list. See diagram:<br>
 ![Venn BRTS vs nonBRTS](http://i.imgur.com/MHGtcZqm.png)
 
-* 6.8.17 : Removed entries from nonBRTS stops list that were already in BRTS stops list.
+* 6.8.17 : Removed entries from nonBRTS stops list that were already in BRTS stops list. Used this formula:<br>
+```=IF(ISREF(INDEX(BRTname,MATCH(F2,BRTname,0))),"y","n")```
+<br> ..then sorted the whole list by the y/n column, and moved all the 'y' rows to another sheet.
 
 **----Following steps are yet to do----**
 
