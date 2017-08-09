@@ -83,6 +83,7 @@ like seen here: <http://www.skulpt.org/>
 * Quickly map rows from a table with lat-long data, geocode addresses etc: <https://www.easymapmaker.com/> , <http://www.hamstermap.com>
 * Python scripts on the web: <http://www.skulpt.org/>
 * JSON viewer and a good place to host and show jsons online: <https://codebeautify.org/jsonviewer/>
+* JSON tree viewer (spl for hierarchical JSON) : <http://jsonviewer.stack.hu/>
 
 ## Useful software, online platforms
 
