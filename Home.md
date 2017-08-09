@@ -47,7 +47,7 @@ For creating apps/scripts/tools (across topics)
 
 #### [[Budget data visualizer]]
 
-#### [[GTFS Feed creator|Project: GTFS feed creation]]
+#### [[GTFS Feed creator|Project: GTFS feed creation]] (same as linked under PMPML topic)
 
 #### [[Match the Following]]
 
