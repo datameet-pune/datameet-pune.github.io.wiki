@@ -16,6 +16,6 @@ These are two separate projects and can proceed independently.
 
 For the programming part, here's the project : **[[Project: GTFS feed creation]]**
 
-The Data part can be further split into two : one project to deal with bus stops, and another to deal with bus routes.
+The Data part can be further split into two : one project to deal with bus stops, and another to deal with bus routes. The input / raw data for this has been released by PMPML on the Pune Open Data portal.
 
 **[[Project: Bus stops database]]** | **[[Project: Bus routes database]]**
