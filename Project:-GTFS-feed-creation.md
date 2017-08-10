@@ -14,7 +14,7 @@ Lead: Nikhil VJ, nikhil.js (at) gmail.com, +919665831250
 * Static GTFS reference : <https://developers.google.com/transit/gtfs/reference/>
 * A forum thread on open source tools for producing GTFS : <https://groups.google.com/forum/#!topic/opentripplanner-users/_N5zXJUc7gE>
 * CowboyGTFS : <https://github.com/jamesku/cowboyGTFS> Attempt at GTFS creation; has done some work on map-based route creation.
-* TransitDataFeeder : <https://trilliumtransit.com/2010/08/21/transitdatafeeder-open-source-web-based-gtfs-creation-and-maintenance-tool/> open source web-based GTFS creation and maintenance tool
+* [TransitDataFeeder](https://github.com/naheedakhtar/transitdatafeeder/tree/master/datafeeder) : open source web-based GTFS creation and maintenance tool made in Java; See [description here](https://trilliumtransit.com/2010/08/21/transitdatafeeder-open-source-web-based-gtfs-creation-and-maintenance-tool/).
 * Listing of GTFS editors on GIS StackExchange : <https://gis.stackexchange.com/a/124120/44746>
 * XLSTools by Bob Heitzman: <https://sites.google.com/site/rheitzman/> This was probably the first and last tool that took spreadsheet data and converted it to GTFS. Since it was limited to excel macros, it had its limitations (including some cumbersome things for the user) and could not be extended further by others. We hope to change that.
 
