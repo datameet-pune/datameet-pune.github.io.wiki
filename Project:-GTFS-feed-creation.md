@@ -15,7 +15,7 @@ Lead: Nikhil VJ, nikhil.js (at) gmail.com, +919665831250
 * A forum thread on open source tools for producing GTFS : <https://groups.google.com/forum/#!topic/opentripplanner-users/_N5zXJUc7gE>
 * CowboyGTFS : <https://github.com/jamesku/cowboyGTFS> Attempt at GTFS creation; has done some work on map-based route creation.
 * TransitDataFeeder : <https://trilliumtransit.com/2010/08/21/transitdatafeeder-open-source-web-based-gtfs-creation-and-maintenance-tool/> open source web-based GTFS creation and maintenance tool
-
+* Listing of GTFS editors on GIS StackExchange : <https://gis.stackexchange.com/a/124120/44746>
 
 ## Steps
 ### 1] GTFS reference (static):
