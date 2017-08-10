@@ -3,10 +3,11 @@
 
 ### 2017-18 Budget
 * [[Pune Budget 2017-18 : table columns description]] : see this to learn about the budget document's original structure
-* [template for filling in 2017-18 budget data](https://drive.google.com/open?id=11gsRfxL1tJMOsoT_Fl6QPXBhVsCCk3vLBZMGmWNIwo8) : simplified, flat column structure from original, maintaining the columns ordering of each sheet so that copy-paste etc is quicker. Alternatively, if using DB, can use this to generate the tables.
-* Task : Create a flat table of budget line items and corresponding values
+* See [Simplified headers for 2017-18 budget tables/sheets](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18%20budget%20simplified%20headers.ods)
+* Task : [[Making flat tables of 2017-18 budget]]
+* Task : Import flat tables created above to a database
 * Task : Create a nested JSON to express the budget document's hierarchy [see sample](https://codebeautify.org/jsonviewer/cbec1dfa)
-* Task : Create a visualization that combines the nested JSON and flat table. See project: [[Budget data visualizer]]
+* Task : Create a visualization that combines the nested JSON and flat table. See: [[Budget data visualizer]]
 
 ### Brainstorming: What we can do
 
