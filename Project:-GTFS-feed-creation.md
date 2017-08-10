@@ -10,6 +10,13 @@ Template mentioned in step 2 is prepared, with some starter data to work with. T
 ## Team
 Lead: Nikhil VJ, nikhil.js (at) gmail.com, +919665831250
 
+## Links
+* Static GTFS reference : <https://developers.google.com/transit/gtfs/reference/>
+* A forum thread on open source tools for producing GTFS : <https://groups.google.com/forum/#!topic/opentripplanner-users/_N5zXJUc7gE>
+* CowboyGTFS : <https://github.com/jamesku/cowboyGTFS> Attempt at GTFS creation; has done some work on map-based route creation.
+* TransitDataFeeder : <https://trilliumtransit.com/2010/08/21/transitdatafeeder-open-source-web-based-gtfs-creation-and-maintenance-tool/> open source web-based GTFS creation and maintenance tool
+
+
 ## Steps
 ### 1] GTFS reference (static):
 
@@ -72,3 +79,4 @@ If you feel that the internal db can be structured in a better way, please put t
 ## Taking this forward
 
 A follow-on project would be creating a GUI system that operates on the three internal db tables. Enabling a user to change the route info comfortably, and then the program takes the updated internal db and generates a fresh GTFS feed. [Here is an album of some mockups](http://imgur.com/a/CQyeU) created by Nikhil, and here is [a full presentation on it](https://docs.google.com/presentation/d/1FuLHS84uHuxQEsEquiWxcuiUdkv7Z8l29ImsYay5SHc/pub?start=false&loop=true&delayms=30000) he had made earlier, before the Pune Open Data Portal had released this bus data.
+
