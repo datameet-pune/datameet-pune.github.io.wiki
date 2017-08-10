@@ -1,3 +1,9 @@
+## Alert
+Came across this: <http://transloc.com/architect-free-gtfs-builder/>
+<br>Checking if it does the job.. if so, then no need to re-make and we can focus instead on adapting the data to get it on board there.
+
+----
+
 ## Aim of this project:
 Create a program that automates the task of generating static GTFS feed of a public transit system, with the input being a simple public transit system's regular daily routes as seen in Indian cities like Pune.
 
