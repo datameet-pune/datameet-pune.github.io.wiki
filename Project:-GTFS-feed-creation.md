@@ -45,25 +45,38 @@ These would get data filled in through the other projects on stops and routes da
 
 From the above three tables (which would be our internal db), the GTFS feed is created, which comprises of a bunch of CSV files with a .txt extension.
 
-**stops.txt** is as-is
-
-**routes.txt** - each route&#39;s id and name
-
-**trips.txt** - if a route has multiple timings instead of frequency, then it is multiplied into multiple trips here. else one trip. Oh, and separate trips for reverse direction.
-
-**frequences.txt** - if a route operates on a frequency, then its here
-
-**stop\_times.txt** - where a trip expands into sequence of stops. This is where the main computation takes place.
-
-**calendar.txt** - static for our purposes.
-
-**agency.txt** - static for our purposes.
+* **stops.txt** is as-is
+* **routes.txt** - each route&#39;s id and name
+* **trips.txt** - if a route has multiple timings instead of frequency, then it is multiplied into multiple trips here. else one trip. Oh, and separate trips for reverse direction.
+* **frequences.txt** - if a route operates on a frequency, then its here
+* **stop\_times.txt** - where a trip expands into sequence of stops. This is where the main computation takes place.
+* **calendar.txt** - static for our purposes.
+* **agency.txt** - static for our purposes.
 
 Please study the GTFS reference site for knowing more about these files/tables.
 
 ### 5] Programming
 
 After understanding the above (gulp!), program it so that given an input with **stops.txt, routes-db** and **sequence-db** filled in, the program generates the remaining sheets (need not be as sheets in an excel.. that was just for my convenience. Output will be each of these sheets being a text file in csv format.)
+
+#### Basic Algorithm:
+1. Pick one route from ```routes-db``` sheet.
+2. Load timings values from ```routes-db``` sheet for that route.
+3. From sequence-db sheet, load stopcode sequences for that route.
+4. Create entry in ```routes.txt```
+5. Based on timings values, calculate number of trips to provision.
+5.1. If timing is in frequency format, then just one trip per direction.
+5.2. Else as many trips as starting times in either direction.
+6. Create trip entries for chosen route in ```trips.txt```.
+7. If frequency-based route, create entry in ```frequencies.txt```.
+7. For each trip, the sequence of stops is to be defined in ```stop_times.txt```. ie, if 30 stops then 30 rows for that trip, with stopcodes.
+8. Timing values are counted up from 00:00hrs at starting stop in case its a frequency based route, or from given start times in case its a fixed timings route.
+10. Estimate the timings of subsequent stops by choosing some methodology. Some options:
+18.2. Assume some time interval between each stop, like 3 mins for example.
+10.1. Calculate distance between stops using lat-long values and assume some average speed of buses.
+11. Remember to set ```timepoint``` as 0 to indicate that time values are approximate and not exact.
+12. Repeat for all trips under the route.
+13. Repeat for all routes.
 
 ### 6] Clarification
 
