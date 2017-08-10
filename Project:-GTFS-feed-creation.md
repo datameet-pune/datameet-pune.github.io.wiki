@@ -8,7 +8,8 @@ python, java, php-mysql, javascript or similar programming, reading and outputti
 Template mentioned in step 2 is prepared, with some starter data to work with. The stops and routes info mentioned in step 3 are yet to be prepared: they will be the outputs of the stops and routes projects. All programming is still to be done, and even the framework/language to use isn't fixed yet. This project is **OPEN** to join in / take up.
 
 ## Team
-Lead: Nikhil VJ, nikhil.js (at) gmail.com, +919665831250
+* Lead: Nikhil VJ, nikhil.js (at) gmail.com, +919665831250
+* [Gaurav Sitlani](https://github.com/orgs/datameet-pune/people/gauravsitlani)
 
 ## Links
 * Static GTFS reference : <https://developers.google.com/transit/gtfs/reference/>
