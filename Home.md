@@ -59,8 +59,7 @@ For creating apps/scripts/tools (across topics)
 
 #### [[Find shape from lat-long, web-based]]
 
-#### Make python scripts work on the web
-like seen here: <http://www.skulpt.org/>
+#### [[Legacy Devnagri to Unicode font converter for formatted documents like word, spreadsheet, presentation]]
 
 ----
 
