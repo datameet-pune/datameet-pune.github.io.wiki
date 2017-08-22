@@ -28,8 +28,8 @@ The Pune budget document has a multi-hierarchical nature. To get it `to a stage 
 1. JNNURM
 1. SPV
 1. SMRY1718
-* CitizensNonPlan1718
-* CitizensPlan1718
+1. CitizensNonPlan1718
+1. CitizensPlan1718
 
 #### Links
 
