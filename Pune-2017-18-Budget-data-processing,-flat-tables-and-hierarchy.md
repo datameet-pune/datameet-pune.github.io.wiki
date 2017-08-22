@@ -14,20 +14,20 @@ The Pune budget document has a multi-hierarchical nature. To get it `to a stage 
 #### Listing the tables in the 2017-18 PMC Budget Book
 1. A_Revenue_Income
 1. A_Revenue_Expenditure
-* A_Revenue_List
-* A_Capital_Expenditure
-* A_Land_Acquisition
-* A_Special_Fund
-* A_DPDC_Machinery_Tree
-* A_Capital_List
-* C_Revenue_Income
-* C_Revenue_Expenditure
-* C_Revenue_List
-* C_Capital_Expenditure
-* C_Capital_List
-* JNNURM
-* SPV
-* SMRY1718
+1. A_Revenue_List
+1. A_Capital_Expenditure
+1. A_Land_Acquisition
+1. A_Special_Fund
+1. A_DPDC_Machinery_Tree
+1. A_Capital_List
+1. C_Revenue_Income
+1. C_Revenue_Expenditure
+1. C_Revenue_List
+1. C_Capital_Expenditure
+1. C_Capital_List
+1. JNNURM
+1. SPV
+1. SMRY1718
 * CitizensNonPlan1718
 * CitizensPlan1718
 
@@ -36,7 +36,9 @@ The Pune budget document has a multi-hierarchical nature. To get it `to a stage 
 * [Learn about the budget document's sections and columns](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Pune-Budget-2017-18-%3A-table-columns-description)
 
 #### How are table-wise budget amounts controlled
-The A_Revenue_Expenditures sheet has many entries that are called transfers to other sections. It seems like the other expenditure sheets 'get their funding' from Revenue_Expenditures.
+The A_Revenue_Expenditures sheet has many entries that are called transfers to other sections. It seems like the other expenditure sheets 'get their funding' from Revenue_Expenditures. 
+
+**To do:** trace the budget items showing transfers to other sections, verify figures.
 
 ## Part 2: Flattening tables
 
@@ -64,7 +66,7 @@ We would now have the budget data in a flat tabular structure. What's more, head
 Screenshot of same table, cleaned up:<br>
 ![RE cleaned](http://i.imgur.com/TDCRVwV.png)
 
-
+File prepared :: **[2017-18 SC flat tables-working.ods](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18%20SC%20flat%20tables-working.ods)**
 
 
 ## Part 3: Expressing the Budget document's hierarchy
@@ -215,4 +217,4 @@ After the various tables / sections data has been flattened, we now have to comb
 **To Do:**<br>
 * Change column layouts of the tables/sections in the flattened tables working doc to make them match the desired combined layout.
 * Copy all entries from all tables into combined layout sheet.
-* Export combined sheet as CSV.
+* Export combined sheet as a CSV file that can be loaded into a DB.
