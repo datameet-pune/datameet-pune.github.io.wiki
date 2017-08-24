@@ -10,8 +10,8 @@ Windirstat<br>![windirstat](http://i.imgur.com/Zb2Zcmtl.png)
 Disk Usage Analyzer (Ubuntu)<br>
 ![disk usage analzer](http://i.imgur.com/81vHNWGl.png)
 
-### Sample Data
-<https://codebeautify.org/jsonviewer/cbec1dfa>
+### Input Data
+Use the data created here: [[Pune 2017-18 Budget data processing, flat tables and hierarchy]]
 
 ### Challenge
 Do it with more than one numerical data field. Example: different years' expenditures.
