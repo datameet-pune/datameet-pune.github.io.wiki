@@ -10,6 +10,9 @@ Browsing assembly constituencies on one map, and village boundaries in another m
 * There are limits to how many things you can overlay on a map one on top of the other. Too many layers would make things confusing.
 * It may be better to load maps side by side with one map showing one set of data, other map showing another set of data. And the maps are in sync.
 
+## Potential applications
+* <https://punecycleplan.wordpress.com/preliminary-draft/> Pune Cycle Plan : there is a lot of map data here like routes, repair shops, parking spaces displayed in different map embed frames, where we could apply synchronized viewing.
+
 ## Links
 * <http://maps.stamen.com/#terrain/16/18.5242/73.8605> : Stamen Maps front page, big map and inset two maps are synchronized.
 
