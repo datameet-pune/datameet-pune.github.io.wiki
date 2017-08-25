@@ -64,6 +64,12 @@ For creating apps/scripts/tools (across topics)
 #### [[Synchronized Map browsing]]
 ----
 
+## Projects with CEE Pune (Centre for Environment Education)
+
+#### [[Participatory Budget submissions management system]]
+
+#### [[Nature Trail location-based discovery application]]
+----
 
 ## Useful tools, resources online
 
