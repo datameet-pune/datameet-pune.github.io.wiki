@@ -34,6 +34,7 @@ To have a tool/platform using which we can collect (and share as we're collectin
 * <https://www.ushahidi.com> : Ushahidi, a map-based crowdsourcing platform.
 * Conversation on DataMeet mailing list about [Consolidating different kinds of data](https://groups.google.com/forum/#!searchin/datameet/rainfall$20data|sort:relevance/datameet/0HP-coeHpCA/-M8lD2sq6WkJ)
 * Conversation on DataMeet mailing list about [Met Data Archive for India - Proposal for a Data Portal](https://groups.google.com/forum/#!searchin/datameet/rainfall$20data%7Csort:relevance/datameet/aBNIqLjrIWM/dG73Q3h5CwAJ)
+* <http://bangmandu.in/> - Running off github pages, this site live-updates location info. Mapbox API is used to gather live data. Figure out how this works, clone it.
 
 ### Resources for custom web form submitting to google former
 * Search "custom web form submit to a google form"
