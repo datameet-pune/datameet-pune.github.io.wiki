@@ -1,7 +1,7 @@
 Working on 2017-18 Budget Data
 
 Author: Nikhil VJ
-<br>Date : during first half of August 2017
+<br>Date : during first half of August 2017 and first week of September 2017
 
 Screenshot of a table from Budget excel published by PMC:<br>
 ![RE orig](http://i.imgur.com/mmABJRN.png)
@@ -70,7 +70,7 @@ Screenshot of same table, cleaned up:<br>
 ![RE cleaned](http://i.imgur.com/TDCRVwV.png)
 
 File prepared :: **[2017-18 SC flat tables-working.ods](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18%20SC%20flat%20tables-working.ods)**
-
+<br>Note: This is not final file; scroll to bottom for downloading final work.
 
 ## Part 3: Expressing the Budget document's hierarchy
 The Pune budget document has a multi-hierarchical nature. [See this screenshot](http://i.imgur.com/wz4vPpo.png) to see an example of the hierarchy of one particular line item.With flattening of the tables in the budget doc, some vital information gets lost. See this screenshot for example:
@@ -201,23 +201,70 @@ So, with just 15 line items in the admin ward sheet this time, and no specific b
 
 * And amounts were changed to be in Rs. instead of in Rs. lakhs.
 
-
 #### Zapping all zeros
 .. because there's a difference between no data and rs.0 budgeted. The original budget doc has a number formatting rule to keep invisible all cells having 0 value. Screenshot: <br>
 ![budget1718 zap zeros.jpg](http://i.imgur.com/tGz3JE7.jpg)
 
 Find + Replace command works well, with `entire cells` option selected. Select `all sheets` to replace all the zero's at a go.
 
-## Part 4: Flat tables : Combining into one
+#### Removing special chars
+* XE12B302/C6-54 : changed `2"` to `2ft` to avoid having double-quotes char in the data.
+* At a few places, undid line wrapping in the work description (ie, made it from multi line to single line)
 
-After the various tables / sections data has been flattened, we now have to combine them.
 
-* Listed out the columns from all the tables. [See here](https://docs.google.com/spreadsheets/d/1vmZEOjpGFql9twcWZTLKyn98ztmqHe3B4yUE6ylPREg/edit#gid=0&range=C2)
-* optimized the column titles, translating to english, and keeping titles same for common fields (like "2017-18 SC budgeted")
+## Part 5: Flat tables : Combining expenditures into one
+
+After the various tables / sections / lists data has been flattened, we now have to combine them.
+
+* Listed out the columns from all the tables.
+* Optimized the column titles, translating to english, and keeping titles same for common fields (like `2017-18 SC budgeted`)
 * Reflected optimized titles back to the flat tables doc.
-* Lined up all the column titles together, removed duplicates, and created a combined layout for the expenditure tables that includes all columns used by various sections. [See here](https://docs.google.com/spreadsheets/d/1vmZEOjpGFql9twcWZTLKyn98ztmqHe3B4yUE6ylPREg/edit#gid=724139371&range=A2)
+* Calculated which columns repeat in how many lists.
+* Created a combined layout for the expenditure tables that includes all columns used by various lists.
+* Added a "list" and a "list sr" column to enable traceback.
+* Working doc for planning this: [2017-18 combined layout planning.ods](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18%20combined%20layout%20planning.ods)
+* Final combined expenditures layout (total 28 columns):
 
-**To Do:**<br>
-* Change column layouts of the tables/sections in the flattened tables working doc to make them match the desired combined layout.
-* Copy all entries from all tables into combined layout sheet.
-* Export combined sheet as a CSV file that can be loaded into a DB.
+. | Column | Features in these many lists
+-- | -- | --
+A | list | --
+B | list sr | --
+C | code | 16
+D | work | 16
+E | 2017-18 SC budgeted | 16
+F | ward | 10
+G | BLP | 4
+H | 2013-14 actual exp | 3
+I | 2014-15 actual exp | 3
+J | 2015-16 actual exp | 4
+K | actual expenditure till 31 march 2015 | 1
+L | actual expenditure till 31 march 2016 | 2
+M | 2016-17 budgeted | 7
+N | 2016-17 budgeted: from debt | 2
+O | 2017-18: from debt | 3
+P | 2017-18: nonplan and other | 3
+Q | allotted till 31 march 2017: from debt | 3
+R | allotted till 31 march 2017: from nonplan | 3
+S | allotted till 31 march 2017: total | 3
+T | project budget | 7
+U | revised allocation | 1
+V | no. of wards | 1
+W | road | 3
+X | electrical | 3
+Y | building | 3
+Z | SRA | 3
+AA | water supply | 3
+AB | drainage | 3
+
+* Saved the flat tables as a new file: [2017-18 SC flat tables-reordering.ods](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18%20SC%20flat%20tables-reordering.ods)
+* Shifted the columns in the various sheets so they all reflect this new layout. Added the "list" and "list sr" columns to all and populated them (second one is a serial number for that sheet).
+* Copied rows from all the expenditure sheets to a new sheet "combined exp".
+* Exported the combined sheet into a CSV with delimiting char set as semicolon (`;`) (choosing this instead of comma (`,`) because many work description cells have comma's but there is no semicolon in the data).
+
+File prepared : **[2017-18-SC-budget-exp-combined.csv](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18-SC-budget-exp-combined.csv)**
+
+## Final files
+* **[2017-18-SC-budget-exp-combined.csv](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18-SC-budget-exp-combined.csv)**
+* **[2017-18 budget parent-child relationship.ods](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18%20budget%20parent-child%20relationship.ods)**
+
+These can be used for budget data viz etc.
