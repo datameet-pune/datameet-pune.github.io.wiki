@@ -67,6 +67,9 @@ For creating apps/scripts/tools (across topics)
 #### [[Legacy Devnagri to Unicode font converter for formatted documents like word, spreadsheet, presentation]]
 
 #### [[Synchronized Map browsing]]
+
+#### [[Live location tracking]]
+
 ----
 
 ## Projects with CEE Pune (Centre for Environment Education)
@@ -76,6 +79,12 @@ For creating apps/scripts/tools (across topics)
 #### [[Nature Trail location-based discovery application]]
 
 #### [[Pune Cycle Plan]]
+
+## Improve upon existing projects / replicate them for applying at our end
+
+#### [Tabula](http://tabula.technology/): [split PDF into table cells and OCR them](https://github.com/tabulapdf/tabula/issues/409)
+
+#### [Bangmandu](http://bangmandu.in/): Clone it. See [technical explanation here](https://github.com/geohacker/bangmandu/issues/4).
 
 ----
 
