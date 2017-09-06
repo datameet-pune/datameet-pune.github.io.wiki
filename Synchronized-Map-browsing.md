@@ -14,5 +14,6 @@ Browsing assembly constituencies on one map, and village boundaries in another m
 * <https://punecycleplan.wordpress.com/preliminary-draft/> Pune Cycle Plan : there is a lot of map data here like routes, repair shops, parking spaces displayed in different map embed frames, where we could apply synchronized viewing.
 
 ## Links
+* <https://github.com/jieter/Leaflet.Sync> : Leaflet.Sync plugin : This has all that we need.
 * <http://maps.stamen.com/#terrain/16/18.5242/73.8605> : Stamen Maps front page, big map and inset two maps are synchronized.
 
