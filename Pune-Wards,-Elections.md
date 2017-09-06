@@ -1,6 +1,6 @@
 ### Available data
  
-* [New wards boundaries (2017 onwards) digitized](https://gist.github.com/answerquest/db11b5c7be7e00765ae33152124aba1e)
+* [New wards boundaries (2017 onwards) digitized](https://gist.github.com/datameet-pune/679d5495bc9c5d79c9a3372fdb3d9896)
 * [List of candidates contesting for 2017 civic (PMC) elections](https://gist.github.com/answerquest/0cfd125093f891c853befa12226eff79) (cleaned,  searchable)
 * [List of corporators elected in 2017 civic (PMC) elections (serving 2017-22)](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/2017-22%20Pune%20wards%20corporators%20info.csv) (cleaned,  searchable)
 * [Composite map showing new and old boundaries and old corporators&#8217; details](https://nikhilvj.carto.com/viz/718f58d8-8e07-11e6-8015-0e3ff518bd15/embed_map)
