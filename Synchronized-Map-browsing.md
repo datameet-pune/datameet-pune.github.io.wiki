@@ -11,7 +11,7 @@ Browsing assembly constituencies on one map, and village boundaries in another m
 * It may be better to load maps side by side with one map showing one set of data, other map showing another set of data. And the maps are in sync.
 
 ## Code resources
-* <https://github.com/jieter/Leaflet.Sync> : Leaflet.Sync plugin : This has all that we need.
+* <https://github.com/jieter/Leaflet.Sync> : Leaflet.Sync plugin : This has all that we need. [See Example](http://jieter.github.io/Leaflet.Sync/examples/syncCursor_dual.html)
 
 ## Applications
 * <https://punecycleplan.wordpress.com/preliminary-draft/> Pune Cycle Plan : there is a lot of map data here like routes, repair shops, parking spaces displayed in different map embed frames, where we could apply synchronized viewing.
