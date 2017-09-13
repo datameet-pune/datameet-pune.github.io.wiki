@@ -15,3 +15,7 @@
 
 ### Quick Tasks
 * Transcribe and merge the data in this image into [this csv](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/2017-22%20Pune%20wards%20corporators%20info.csv) : Image having Pune zones and ward office wise distribution of new 2017 wards: [Click here](http://i.imgur.com/2LOkP1N.jpg)
+
+### Links to data sources
+* 2017 PMC elections winning candidates list: <https://pmc.gov.in/en/pmc-election-2017-winning-candidate-list>
+* 2017-onwards ward maps for Pune: <https://pmc.gov.in/en/electoral-ward>
