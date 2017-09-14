@@ -39,6 +39,10 @@ Here's where we differentiate from OSM. The website has different topics, listed
 * the data we want to collect may be map-based, but not cartographic or appropriate for putting on a general-purpose map. Example: Rent prices, popular wada-pav stalls
 * Since the data we'd want to collect can be raw, not thoroughly structured / referenced in nature, we wouldn't want to use a db where there is global moderator monitoring and things can get flagged and deleted beyond our control. We may want to push finalized data to OSM, but at collection stage it may be better to have a "safe space" so to say.
 
+### Backend option 2 : Use Mapbox API to collect this data
+* See article: [The Datasets API is now available to all!](https://blog.mapbox.com/the-datasets-api-is-now-available-to-all-29942ac49015)
+* See [Mapbox API Documentation](https://www.mapbox.com/api-documentation/#datasets)
+
 
 ----
 
