@@ -20,12 +20,13 @@ Here's where we differentiate from OSM. The website has different topics, listed
 1. There a map shows the data collected so far. And there's statistics displayed. And further down the page, detailed blog-like listing of data points gathered.
 1. User can place / drag a pin on the map to enter a new data point, enter relevant information and submit. 
 1. "Relevant information" : this is where the need for this platform emerges. 
-1. Some tags (`key=value` pairs) will be preset (or _hard-coded_) by the topic initiator. Example: `amenity=school`, `operator=Pune Municipal Corporation` ([See OSM wiki entry for school](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool)).
+1. Some tags (`key=value` pairs) will be preset (or _hard-coded_) by the topic initiator. Example: `amenity=school`, `operator=Pune Municipal Corporation`. The contributor cannot edit these.
 1. Then there are more tags like `name` (ie, key is `name` and value we fill) that are mandatory to fill. 
 1. And then there are optional tags that the topic initiator has offered, for example `number_of_classrooms` and  the user may fill this or leave it empty. 
 1. And THEN there are user-entered key-value pairs. User can enter more data, can add as many key-value pairs as needed in addition to the ones already decided. (see screenshot below)<br>![screenshot-tags in OSM](https://i.imgur.com/wcsx7vg.png)
-1. There will be search-as-you-type auto-suggest for the keys so that custom tags entered by other users for this topic are suggested first, followed by custom tags entered in the whole site.
+1. There will be search-as-you-type auto-suggest for the new keys so that keys entered by other users for this topic are suggested first, followed by keys entered in the whole site.
 1. As the data collects, the topic initiator will get to see the different tags entered or skipped by contributors, and could update which tags are preset, mandatory, optional and whether new tags should be allowed or not.
+1. Reference: see [OSM wiki entry for school](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) for suggested tags that can go with `amenity=school`. These pages could be loaded when the topic initiator is creating or editing the topic, to suggest associated tags.
 
 ### Backend option 1 : Use Openstreetmap to collect this data.
 **Pros**
