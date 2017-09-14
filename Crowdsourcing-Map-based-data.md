@@ -19,8 +19,28 @@ Brainstorming:
 ### Aim
 To have a tool/platform using which we can collect (and share as we're collecting) map-based data for any topic.
 
-> Q. Why not use Openstreetmap?
-> <br>A. Because the data we want to collect may be map-based, but not cartographic or appropriate for putting on a general-purpose map. Example: Rent prices
+### Front end : viewing / extracting data
+Check out **<https://overpass-turbo.eu/>**.
+
+![overpass-purbo-screenshot](https://i.imgur.com/dm0CcNQ.png)
+
+Same functionality as that of Overpass Turbo tool, ie..
+
+* User runs a query using `key=value` combination or other such queries ([see examples here](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_API_by_Example))
+* Is able to see result and extract the data in multiple forms just as Overpass Turbo does.
+
+### Front end: contributing data
+<to be done>
+
+### Backend option 1 : Use Openstreetmap to collect this data.
+**Pros**
+* Existing database backend, so no need to develop our own.
+* Could be done with little to no costs for server etc.
+
+**Cons**
+* the data we want to collect may be map-based, but not cartographic or appropriate for putting on a general-purpose map. Example: Rent prices, popular wada-pav stalls
+* Since the data we'd want to collect can be raw, not thoroughly structured / referenced in nature, we wouldn't want to use a db where there is global moderator monitoring and things can get flagged and deleted beyond our control. We may want to push finalized data to OSM, but at collection stage it may be better to have a "safe space" so to say.
+
 
 ----
 
