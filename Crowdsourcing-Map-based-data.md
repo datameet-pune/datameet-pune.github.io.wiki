@@ -1,19 +1,3 @@
-### What kind of data might we gather
-
-Brainstorming:
-
-* groundwater data
-* urban farms
-* ranwater harvesting
-* solar water heater usage
-* composting
-* waste segregation
-* industries / factories
-* govt offices
-* rent, prices of housing and shops
-* create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
-* prices of different items : food, FMCGs, hardware, services etc : tracking it over time
-
 ## Project: Website for Crowdsourcing map based data
 
 ### Aim
@@ -71,3 +55,17 @@ Here's where we differentiate from OSM. The website has different topics, listed
 * <https://github.com/heaversm/google-custom-form>
 * <https://wiki.base22.com/display/btg/Send+data+to+Google+docs+using+a+web+form+and+AJAX>
 * <http://bionicteaching.com/custom-web-form-to-google-sheets/>
+
+## Brainstorming: What kind of data might we gather
+
+* groundwater data
+* urban farms
+* ranwater harvesting
+* solar water heater usage
+* composting
+* waste segregation
+* industries / factories
+* govt offices
+* rent, prices of housing and shops
+* create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
+* prices of different items : food, FMCGs, hardware, services etc : tracking it over time
