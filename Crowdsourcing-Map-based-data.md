@@ -14,7 +14,7 @@ Brainstorming:
 * create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
 * prices of different items : food, FMCGs, hardware, services etc : tracking it over time
 
-## Project: Tool for Crowdsourcing map based data
+## Project: Website for Crowdsourcing map based data
 
 ### Aim
 To have a tool/platform using which we can collect (and share as we're collecting) map-based data for any topic.
@@ -26,11 +26,21 @@ Check out **<https://overpass-turbo.eu/>**.
 
 Same functionality as that of Overpass Turbo tool, ie..
 
-* User runs a query using `key=value` combination or other such queries ([see examples here](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_API_by_Example))
+* User runs a query using a tag or `key=value` combination or other such queries ([see examples here](http://wiki.openstreetmap.org/wiki/Tags))
 * Is able to see result and extract the data in multiple forms just as Overpass Turbo does.
 
 ### Front end: contributing data
-<to be done>
+Here's where we differentiate from OSM. The website has different topics, listed in the way open data portals are ([example](https://data.gov.in/)). 
+
+1. User goes into a topic, for example "Government schools in Pune".
+1. There a map shows the data collected so far. And there's statistics displayed. And further down the page, detailed blog-like listing of data points gathered.
+1. User can place / drag a pin on the map to enter a new data point, enter relevant information and submit. 
+1. "Relevant information" : this is where the need for this platform emerges. Some tags (`key=value` pairs) will be fixed by the topic initiator with value present. Example: . 
+1. Then there are more tags like `name` (ie, key is `name` and value we fill) that are mandatory to fill. 
+1. And then there are optional fields that the initiator has set, like `number_of_classrooms` that the user may fill or leave empty. 
+1. And THEN there are user-entered key-value pairs. User can enter more data, can add as many key-value pairs as needed in addition to the ones already decided. (see screenshot below)
+
+![screenshot-tags in OSM](https://i.imgur.com/wcsx7vg.png)
 
 ### Backend option 1 : Use Openstreetmap to collect this data.
 **Pros**
