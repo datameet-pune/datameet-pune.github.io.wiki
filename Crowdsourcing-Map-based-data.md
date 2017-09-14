@@ -13,6 +13,8 @@ Same functionality as that of Overpass Turbo tool, ie..
 * User runs a query using a tag or `key=value` combination or other such queries ([see examples here](http://wiki.openstreetmap.org/wiki/Tags))
 * Is able to see result and extract the data in multiple forms just as Overpass Turbo does.
 
+Difference from OSM : This website will not generate tilesets / slippy maps. It will simply make all the collected data available for bulk or custom extraction as Overpass Turbo does.
+
 ### Front end: contributing data
 Here's where we differentiate from OSM. The website has different topics, listed in the way open data portals are ([example](https://data.gov.in/)). 
 
