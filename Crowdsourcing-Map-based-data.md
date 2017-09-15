@@ -42,7 +42,7 @@ Here's where we differentiate from OSM. The website has different topics, listed
 ### Backend option 2 : Use Mapbox API to collect this data
 * See article: [The Datasets API is now available to all!](https://blog.mapbox.com/the-datasets-api-is-now-available-to-all-29942ac49015)
 * See [Mapbox API Documentation](https://www.mapbox.com/api-documentation/#datasets)
-
+* See this [discussion on Bangmandu.in repo](https://github.com/geohacker/bangmandu/issues/4)
 
 ----
 
