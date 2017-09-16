@@ -28,7 +28,8 @@ Here's where we differentiate from OSM. The website has different topics, listed
 1. And THEN there are user-entered key-value pairs. User can enter more data, can add as many key-value pairs as needed in addition to the ones already decided. (see screenshot below)<br>![screenshot-tags in OSM](https://i.imgur.com/wcsx7vg.png)
 1. There will be search-as-you-type auto-suggest for the new keys so that keys entered by other users for this topic are suggested first, followed by keys entered in the whole site.
 1. As the data collects, the topic initiator will get to see the different tags entered or skipped by contributors, and could update which tags are preset, mandatory, optional and whether new tags should be allowed or not.
-1. Reference: see [OSM wiki entry for school](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) for suggested tags that can go with `amenity=school`. These pages could be loaded when the topic initiator is creating or editing the topic, to suggest associated tags.
+1. Reference: see [OSM wiki entry for school](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) for suggested tags that can go with `amenity=school`. These pages could be loaded when the topic initiator is creating or editing the topic, to suggest associated tags for including.
+1. Obviously the topic page also has an export link / section for exporting all the data gathered under this topic so far.
 
 ### Backend option 1 : Use Openstreetmap to collect this data.
 **Pros**
