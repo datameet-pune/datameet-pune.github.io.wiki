@@ -43,6 +43,20 @@ Here's where we differentiate from OSM. The website has different topics, listed
 * See article: [The Datasets API is now available to all!](https://blog.mapbox.com/the-datasets-api-is-now-available-to-all-29942ac49015)
 * See [Mapbox API Documentation](https://www.mapbox.com/api-documentation/#datasets)
 * See this [discussion on Bangmandu.in repo](https://github.com/geohacker/bangmandu/issues/4)
+* To figure out : Does using a public form to add data to the mapbox dataset entail unmasking the private accessToken and exposing it to the www? If yes, then would it be better to put the form in a users-only zone and recording the submitter's userid and possibly IP addr for back-tracing?
+
+**Pros:** Same pros as OSM option, and..<br>
+* It's our database and we don't have to fear sudden deletions by moderators from the other side of the planet.
+
+**Cons:**
+* Free account has limitations. It might be good for the pilot phase but if we go live then it gets into paid territory.
+
+**Grace:**
+* Mapbox has pay-as-you-go mode, which could be relied upon in initial days when we don't know how things will pan out.
+
+### Backend option 3 : Make own database
+* DB structure has to be compatible with the extensible key-value pairs structure. Regular MySQL tables won't do.
+* Need to figure out options for this.
 
 ----
 
