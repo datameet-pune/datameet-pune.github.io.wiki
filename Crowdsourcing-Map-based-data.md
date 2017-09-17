@@ -91,4 +91,5 @@ Here's where we differentiate from OSM. The website has different topics, listed
 * govt offices
 * rent, prices of housing and shops
 * create a base layer of societies and residential buildings in Pune, onto which other data like waste segregation status, RWH etc can be put
+* citizen reporting sightings of animals, birds, plants, mushrooms etc
 * prices of different items : food, FMCGs, hardware, services etc : tracking it over time
