@@ -30,6 +30,7 @@ Here's where we differentiate from OSM. The website has different topics, listed
 1. As the data collects, the topic initiator will get to see the different tags entered or skipped by contributors, and could update which tags are preset, mandatory, optional and whether new tags should be allowed or not.
 1. Reference: see [OSM wiki entry for school](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) for suggested tags that can go with `amenity=school`. These pages could be loaded when the topic initiator is creating or editing the topic, to suggest associated tags for including.
 1. Obviously the topic page also has an export link / section for exporting all the data gathered under this topic so far.
+1. Image uploading also to be there. Explore possibility to hosting the uploaded images on imgur the way github or stackexchange does when we upload images when filing issues. [See here for clues](https://stackoverflow.com/search?q=upload+to+imgur+from+form). Alternately, take image URL and give instructions to users to upload on imgur or elsewhere and share link.
 
 ### Backend option 1 : Use Openstreetmap to collect this data.
 **Pros**
