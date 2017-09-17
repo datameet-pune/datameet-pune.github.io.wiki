@@ -58,7 +58,7 @@ Here's where we differentiate from OSM. The website has different topics, listed
 
 ### Backend option 3 : Make own database
 * DB structure has to be compatible with the extensible key-value pairs structure. Regular MySQL tables won't do.
-* Need to figure out options for this.
+* Need to figure out options for this. Have to find something that works on a server/config that doesn't cost the moon.
 
 ----
 
