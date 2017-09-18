@@ -22,9 +22,6 @@ Taking Census data as the benchmark, we can compare the shapefile data with it a
 
 400 villages in census data don't have a corresponding shape, and 616 shapes in shapefile don't have a matching census entry. We can separate out this data and attempt to reconcile it.
 
-### Related projects
-* [IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
-
 ### Version numbers explanation
 * v1: First dump we received of MH Villages shapefile. This had only 2001 census codes; and did not have 2011 census codes nor did it have the names of the villages.
 * v2: Second dump of MH Villages shapefile with 2001, 2011 census codes and village names too. So we decided to work with this.
@@ -32,8 +29,12 @@ Taking Census data as the benchmark, we can compare the shapefile data with it a
 * v2W1: made for use in web interface. New columns added to have a unique, non-blank field for indexing. Also, some initially detected obvious errors were fixed (tracked in tracking sheet)
 * v2W2: Optimized v2W1 to smaller size by using the simplify feature on mapshaper.org. (zipped shapefile is 32mb; was 122mb earlier)
 
+### Related projects
+* [IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
+* [indian_village_directory](https://github.com/gggodhwani/indian_village_directory) : List of villages in India with census codes from both 2011 and 2001 census, programmatically scraped from <http://lgdirectory.gov.in/>
+
 ### Links
 * <http://www.mrsac.gov.in> MRSAC : Maharashtra Remote Sensing Applications Centre
 * [MRSAC Geo-referencing of Village Map Project (GVMP)](http://mrsac.gov.in/en/projects/high-resolution-data-base-mapping/geo-referencing-village-map-project-gvmp) : this is probably where the MH Villages shapefile has come from.
 * [MRSAC: Taluka maps](http://www.mrsac.gov.in/en/taluka-maps) : PDFs of talukas, with the village boundaries and names. These can be taken as official/benchmark source to compare the MH Villages shapefile's village and taluka boundaries with, and to detect missing villages, clarify boundaries etc.
-
+* <http://lgdirectory.gov.in/> : Local Government Directory : facilitates State Departments to update the directory with newly formed panchayats/local bodies,re-organization in panchayats, conversion from Rural to Urban area etc and provide the same info in public domain.
