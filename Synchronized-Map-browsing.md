@@ -14,8 +14,8 @@ Browsing assembly constituencies on one map, and village boundaries in another m
 * <https://github.com/jieter/Leaflet.Sync> : Leaflet.Sync plugin [See code example](https://jsfiddle.net/nikhilvj/s4d9o4x8/10/)
 
 ## Applications
+* [Pune ward maps : side-by-side compare 2007-12, 2012-17, 2017-22 maps](https://answerquest.github.io/pune_07-12-17_sync.html) -- Implemented by Nikhil, more work like labels possible
 * <https://punecycleplan.wordpress.com/preliminary-draft/> Pune Cycle Plan : there is a lot of map data here like routes, repair shops, parking spaces displayed in different map embed frames, where we could apply synchronized viewing.
-* Pune ward maps : side-by-side compare 2007-12, 2012-17, 2017-22 maps
 * Create a map comparison app page where user can upload multiple shapefiles in respective maps.
 
 ## Links
