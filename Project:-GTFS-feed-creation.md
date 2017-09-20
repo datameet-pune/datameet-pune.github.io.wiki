@@ -1,9 +1,3 @@
-## Alert
-Came across this: <http://transloc.com/architect-free-gtfs-builder/>
-<br>Checking if it does the job.. if so, then no need to re-make and we can focus instead on adapting the data to get it on board there.
-
-----
-
 ## Aim of this project:
 Create a program that automates the task of generating static GTFS feed of a public transit system, with the input being a simple public transit system's regular daily routes as seen in Indian cities like Pune.
 
@@ -24,6 +18,8 @@ Template mentioned in step 2 is prepared, with some starter data to work with. T
 * [TransitDataFeeder](https://github.com/naheedakhtar/transitdatafeeder/tree/master/datafeeder) : open source web-based GTFS creation and maintenance tool made in Java; See [description here](https://trilliumtransit.com/2010/08/21/transitdatafeeder-open-source-web-based-gtfs-creation-and-maintenance-tool/).
 * Listing of GTFS editors on GIS StackExchange : <https://gis.stackexchange.com/a/124120/44746>
 * XLSTools by Bob Heitzman: <https://sites.google.com/site/rheitzman/> This was probably the first and last tool that took spreadsheet data and converted it to GTFS. Since it was limited to excel macros, it had its limitations (including some cumbersome things for the user) and could not be extended further by others. We hope to change that.
+* <http://transloc.com/architect-free-gtfs-builder/> 20.9.17: Found this service does pretty much the same things we're trying to achieve. Applied a week ago to have an account made; haven't heard back from them since.
+* <https://github.com/search?utf8=%E2%9C%93&q=gtfs+builder&type=> Search on github for gtfs projects : keep an eye out for similar work already going on, let's merge if possible.
 
 ## Steps
 ### 1] GTFS reference (static):
