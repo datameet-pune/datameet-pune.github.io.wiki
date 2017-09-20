@@ -31,7 +31,7 @@ Taking Census data as the benchmark, we can compare the shapefile data with it a
 
 ### Related projects
 * [IndiaWikiFiles](https://github.com/IndiaWikiFiles/Maharashtra) : Wiki files for villages and towns in Maharashtra based on Census 2011 (the project has work going on for other states too)
-* [indian_village_directory](https://github.com/gggodhwani/indian_village_directory) : List of villages in India with census codes from both 2011 and 2001 census, programmatically scraped from <http://lgdirectory.gov.in/>
+* [indian_village_directory](https://github.com/gggodhwani/indian_village_directory) : List of villages in India with census codes from 2011, programmatically scraped from <http://lgdirectory.gov.in/>
 
 ### Links
 * <http://www.mrsac.gov.in> MRSAC : Maharashtra Remote Sensing Applications Centre
