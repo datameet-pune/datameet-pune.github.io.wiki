@@ -38,3 +38,6 @@ Taking Census data as the benchmark, we can compare the shapefile data with it a
 * [MRSAC Geo-referencing of Village Map Project (GVMP)](http://mrsac.gov.in/en/projects/high-resolution-data-base-mapping/geo-referencing-village-map-project-gvmp) : this is probably where the MH Villages shapefile has come from.
 * [MRSAC: Taluka maps](http://www.mrsac.gov.in/en/taluka-maps) : PDFs of talukas, with the village boundaries and names. These can be taken as official/benchmark source to compare the MH Villages shapefile's village and taluka boundaries with, and to detect missing villages, clarify boundaries etc.
 * <http://lgdirectory.gov.in/> : Local Government Directory : facilitates State Departments to update the directory with newly formed panchayats/local bodies,re-organization in panchayats, conversion from Rural to Urban area etc and provide the same info in public domain.
+
+### More datasets
+* <https://github.com/justinelliotmeyers?utf8=%E2%9C%93&tab=repositories&q=india&type=&language=> Multiple datasets here, it would be worth to compare all the different datasets we have.
