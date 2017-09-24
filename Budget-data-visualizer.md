@@ -18,4 +18,5 @@ Do it with more than one numerical data field. Example: different years' expendi
 
 ### Links 
 * <http://ourpuneourbudget.in/files/pune-budget-viz-2.html> Created by Nikhil for 2016-17 budget data
-* Online JSON viewer: <http://jsonviewer.stack.hu/> : good for seeing hierarchical JSON.
+* Online JSON viewer: <http://jsonviewer.stack.hu/> : good for seeing hierarchical JSON
+* <https://www.jstree.com/> jsTree : open source library for rendering collapsible JSON
