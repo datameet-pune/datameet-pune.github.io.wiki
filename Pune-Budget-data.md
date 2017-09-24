@@ -19,3 +19,4 @@
 * Bring out ward-wise (using ward number info given in some of the entries) various expenditures.
 
 ### Project : [[Pune 2017-18 Budget data processing, flat tables and hierarchy]]
+### Project : [[Budget data visualizer]]
