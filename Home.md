@@ -111,7 +111,7 @@ For creating apps/scripts/tools (across topics)
 * PlantText : text language for generating flow charts <https://www.planttext.com/>
 * Google Drive CMS : a Google Sheet with a custom menu option to publish the content of that spreadsheet to your site's API. <https://www.drivecms.xyz/>
 * Firebase : Lot of database related stuff. Can capture data coming in from GoogleDriveCMS or others; can be used for remotely pushing changes to apps, for authentication etc. <https://firebase.google.com/>
-
+* Netlify : CMS that can run off github pages <https://www.netlifycms.org/>
 
 ## Useful software, online platforms
 
