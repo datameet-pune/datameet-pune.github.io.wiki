@@ -1,7 +1,7 @@
 Working on 2017-18 Budget Data
 
 Author: Nikhil VJ
-<br>Date : during first half of August 2017 and first week of September 2017
+<br>Date : during first half of August 2017 and first week and last week of September 2017
 
 Screenshot of a table from Budget excel published by PMC:<br>
 ![RE orig](http://i.imgur.com/mmABJRN.png)
@@ -110,9 +110,9 @@ This file captures the budget book's hierarchy through self-referencing / parent
 ![budget17-18 parentchild file](http://i.imgur.com/nyU5e7T.png)
 
 
-#### Mapping budget sheets to code sheets
+#### Mapping budget sheets to hierarchy sheets
 
-budget sheet | code sheet
+budget sheet | hierarchy sheet
 --|--
 A_Revenue_Income | RI
 A_Revenue_Expenditure | RE
@@ -134,6 +134,32 @@ CitizensNonPlan1718 | PB
 CitizensPlan1718 | PB
 
 As seen above, data from multiple sections comes in common code sheets. Example: both `A_Revenue_Expenditure` and `A_Revenue_List` have their hierarchy expressed in `RE`. That is because  `A_Revenue_List` has items whose parents are in `A_Revenue_Expenditure`.
+
+#### Quick reference for RE PB etc:
+* RE = Revenue (running) Expenditure
+* CE = Capital Expenditure
+* FE = Special Expenditure
+* XE = Water Budget (Part C) Revenue Expenditure
+* ZE = Water Budget (Part C) Capital Expenditure
+* ADM = Ward Office Expenditure
+* PB = Participatory Budget Expenditure
+* RI = Revenue (running) Income
+* XI = Water Budget Revenue (running) Income
+
+
+#### Generating hierarchical JSON
+**Hierarchical JSON** is a de facto standard for building visualizations for hierarchical data. In this project we have expressed the hierarchy in a **self-referencing tabular form**. It's hard to find open source visualizations that use that, but there are many json users. [See this page for examples](http://www.michelepasin.org/blog/2013/06/21/messing-around-wih-d3-js-and-hierarchical-data/).
+
+That said, it is much tougher for a person to CREATE this kind of data in the nested JSON form, and much easier to do in tabular form. Hence we start with the tabular form. And once made, we can convert it to JSON via a program.
+
+Convert tabular:<br> ![csv](https://i.imgur.com/YCcOcnh.jpg) <br>to JSON:<br> ![json](https://i.imgur.com/UtWMKpZ.jpg)
+
+Nikhil has created a script, hosted on a webpage, to do exactly this:
+
+**[Self-referencing table to Hierarchical JSON converter](https://answerquest.github.io/selfrefCSV_2_hierarchJSON.html)**
+
+So, from the budget hierarchy spreadsheet that we created, each sheet was output as CSV, and then fed into the converter to generate corresponding JSON. The CSVs and JSONs are stored in the repo in the **[budget/hierarchy2017-18 folder](https://github.com/datameet-pune/datameet-pune.github.io/tree/master/budget/hierarchy2017-18)**.
+
 
 ----
 
@@ -263,10 +289,28 @@ AB | drainage | 3
 
 File prepared : **[2017-18-SC-budget-exp-combined.csv](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18-SC-budget-exp-combined.csv)**
 
+
+## Part 6: Tracking inter-sheet allocations
+While there are 7 separate expenditure sections found in the hierarchy doc (RE, CE, FE, XE, ZE, ADM, PB), they are all not getting funds independently. Here let us trace the budget items that actually stand for re-allocation of outlay to another section.
+
+Main focus: RE (A_Revenue_Expenditure)
+
+code | work |  2017-18 SC budgeted
+-- | -- | --
+RE61A101|59. अंदाजपत्रक 'क' कडे वर्ग|-25,33,67,047
+
+... yet to be completed.
+-----
+
 ## Final files
-* **[2017-18-SC-budget-exp-combined.csv](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18-SC-budget-exp-combined.csv)**
-* **[2017-18 budget parent-child relationship.ods](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18%20budget%20parent-child%20relationship.ods)**
+* Data: **[2017-18-SC-budget-exp-combined.csv](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/2017-18-SC-budget-exp-combined.csv)**
+<br>Hierarchy:<br>
+* [RE.json](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/hierarchy2017-18/RE.json)
+* [CE.json](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/hierarchy2017-18/CE.json)
+* [FE.json](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/hierarchy2017-18/FE.json)
+* [XE.json](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/hierarchy2017-18/XE.json)
+* [ZE.json](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/hierarchy2017-18/ZE.json)
+* [ADM.json](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/hierarchy2017-18/ADM.json)
+* [PB.json](https://github.com/datameet-pune/datameet-pune.github.io/blob/master/budget/hierarchy2017-18/PB.json)
 
 These can be used for budget data viz etc.
-
-**Next steps: [Budget Data Visualizer](https://github.com/datameet-pune/datameet-pune.github.io/wiki/Budget-data-visualizer)**
