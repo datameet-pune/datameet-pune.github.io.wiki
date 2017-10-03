@@ -20,4 +20,5 @@ Do it with more than one numerical data field. Example: different years' expendi
 * <http://ourpuneourbudget.in/files/pune-budget-viz-2.html> Created by Nikhil for 2016-17 budget data
 * Online JSON viewer: <http://jsonviewer.stack.hu/> : good for seeing hierarchical JSON
 * <https://www.jstree.com/> jsTree : open source library for rendering collapsible JSON
-* [Treetable](http://www.jqueryscript.net/table/Treeview-Style-Hierarchical-Table-with-jQuery-D3.js-Treetable.html): Treeview Style Hierarchical Table with jQuery and D3.js
+* [Treeview Style Hierarchical Table with jQuery and D3.js](http://www.jqueryscript.net/table/Treeview-Style-Hierarchical-Table-with-jQuery-D3.js-Treetable.html)
+* [Display table data like folders and files](http://www.jqueryscript.net/table/jQuery-Plugin-For-Displaying-A-Tree-Of-Data-In-A-Table-treetable.html)
