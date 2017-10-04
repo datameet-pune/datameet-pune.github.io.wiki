@@ -112,6 +112,8 @@ For creating apps/scripts/tools (across topics)
 * Google Drive CMS : a Google Sheet with a custom menu option to publish the content of that spreadsheet to your site's API. <https://www.drivecms.xyz/>
 * Firebase : Lot of database related stuff. Can capture data coming in from GoogleDriveCMS or others; can be used for remotely pushing changes to apps, for authentication etc. <https://firebase.google.com/>
 * Netlify : CMS that can run off github pages <https://www.netlifycms.org/>
+* JSZip : <http://stuk.github.io/jszip/> javascript library for creating, reading and editing .zip files in browser
+* epub.js : render .epub files in browser <https://github.com/futurepress/epub.js/>
 
 ## Useful software, online platforms
 
