@@ -29,6 +29,8 @@ Projects listing:
 
 ## Maps, Administrative
 
+#### [[OSM Mapping Party for rural Maharashtra]]
+
 #### [[Maharashtra Villages mapping]]
 
 #### [[Pune Wards, Elections]]
