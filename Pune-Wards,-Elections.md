@@ -21,3 +21,7 @@
 ### Links to data sources
 * 2017 PMC elections winning candidates list: <https://pmc.gov.in/en/pmc-election-2017-winning-candidate-list>
 * 2017-onwards ward maps for Pune: <https://pmc.gov.in/en/electoral-ward>
+* http://www.punediary.com/html/politicians.html> 2002 elected corporators
+* <http://www.punediary.com/html/pmc_electons1.html> 2002 contesting candidates
+* <http://dgpspune.com/?p=1430> Details of 2012-17 prabhag 36 corporators
+* <http://www.punediary.com/html/politiciansold.html> Pre-2002 corporators details
