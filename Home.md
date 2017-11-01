@@ -75,6 +75,8 @@ For creating apps/scripts/tools (across topics)
 
 #### [[Live location tracking]]
 
+#### [[Mapbox API plugin for wordpress]]
+
 ----
 
 ## Projects with CEE Pune (Centre for Environment Education)
