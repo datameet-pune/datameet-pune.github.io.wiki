@@ -17,5 +17,5 @@ Addition :
 * Location Module (Lite) for Contact Form 7: Just another Contact Form 7 Extension. Let users send their location. <https://wordpress.org/plugins/location-module-for-contact-form-7/>
 * Location Picker Contact Form 7 – Add location picker using Google Map. (Capture longitute, latitude and address using just one click on contact form 7) <https://wordpress.org/plugins/location-picker/>
 * CF7 Google Sheets Connector: <https://wordpress.org/plugins/cf7-google-sheets-connector/> Form submissions instantly get added to a google spreadsheet. We could take it forward from there.. process the new spreadsheet row and upload to Mapbox dataset. 
-
+* Contact form 7 TO API : An addon to transmit contact form 7 entries to remote API using POST or GET. <https://wordpress.org/plugins/cf7-to-api/> could use this for posting to mapbox api
 
