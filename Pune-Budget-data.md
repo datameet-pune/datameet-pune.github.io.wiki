@@ -18,5 +18,6 @@
 * Load multiple years' data into the same database and start exploring it all.
 * Bring out ward-wise (using ward number info given in some of the entries) various expenditures.
 
-### Project : [[Pune 2017-18 Budget data processing, flat tables and hierarchy]]
+### Project : [[Pune 2017-18 Budget data processing, flat tables and hierarchy]] - DONE
+
 ### Project : [[Budget data visualizer]]
