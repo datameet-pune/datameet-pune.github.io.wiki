@@ -74,6 +74,7 @@ Here's where we differentiate from OSM. The website has different topics, listed
 * Conversation on DataMeet mailing list about [Met Data Archive for India - Proposal for a Data Portal](https://groups.google.com/forum/#!searchin/datameet/rainfall$20data%7Csort:relevance/datameet/aBNIqLjrIWM/dG73Q3h5CwAJ)
 * <http://bangmandu.in/> - Running off github pages, this site live-updates location info. Mapbox API is used to gather live data. Figure out how this works, clone it. [See technical explanation here](https://github.com/geohacker/bangmandu/issues/4) (Update: figured out how to do it with client-side JS; accesstoken exposure concern is there)
 * [Tree mapping campaign in Bengaluru by Gubbi Labs](https://gubbilabs.github.io/tree-map/index.html), uses mapbox api, [see script here](https://github.com/gubbilabs/tree-map/blob/gh-pages/build-satellite.js)
+* Project open data: [site](https://project-open-data.cio.gov/) [schema](https://project-open-data.cio.gov/v1.1/schema/)
 
 ### Resources for custom web form submitting to google former
 * Search "custom web form submit to a google form"
