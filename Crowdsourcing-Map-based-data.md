@@ -1,8 +1,9 @@
-## Project: Website for Crowdsourcing map based data
+# Project: Website for Crowdsourcing map based data
 
-### Aim
+## Aim
 To have a tool/platform using which we can collect (and share as we're collecting) map-based data for any topic.
 
+## Front end
 ### Front end : viewing / extracting data
 Check out **<https://overpass-turbo.eu/>**.
 
@@ -15,8 +16,9 @@ Same functionality as that of Overpass Turbo tool, ie..
 
 Difference from OSM : This website will not generate tilesets / slippy maps. It will simply make all the collected data available for bulk or custom extraction as Overpass Turbo does.
 
+
 ### Front end: contributing data
-Here's where we differentiate from OSM. The website has different topics, listed in the way open data portals are ([example](https://data.gov.in/)). 
+Here's where we differentiate from OSM. The website has different instances or topics created by its users, listed in the way open data portals are ([example](https://data.gov.in/)). 
 
 1. User goes into a topic, for example "Government schools in Pune".
 1. There a map shows the data collected so far. And there's statistics displayed. And further down the page, detailed blog-like listing of data points gathered.
@@ -31,7 +33,20 @@ Here's where we differentiate from OSM. The website has different topics, listed
 1. Reference: see [OSM wiki entry for school](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) for suggested tags that can go with `amenity=school`. These pages could be loaded when the topic initiator is creating or editing the topic, to suggest associated tags for including.
 1. Obviously the topic page also has an export link / section for exporting all the data gathered under this topic so far.
 1. Image uploading also to be there. Explore possibility to hosting the uploaded images on imgur the way github or stackexchange does when we upload images when filing issues. [See here for clues](https://stackoverflow.com/search?q=upload+to+imgur+from+form). Alternately, take image URL and give instructions to users to upload on imgur or elsewhere and share link.
+1. Import : the user can bulk-import existing data from OSM for that topic. The OSM id and versioning will have to be preserved to ensure re-integration into OSM in future (if we push the collected data to OSM, these points should not duplicate). Also, compatibility with the preset and mandatory key-value pairs will have to be addressed.
+1. Bulk import : Enable submitting bulk data in CSV or other formats. This enables people that have already done some work on the topic to pool in their work.
+1. A comments / discussion space is there for discussions to happen. specific data-points can be referred using shortcodes or so.
 
+### Front end : Improving data
+1. This could start as a derivative of the data collecting instance discussed in the previous section.
+1. It could also be initiated from an import from OSM.
+1. Over here, instead of contributing new places, existing data is shown and users can click to improve data points by filling in additional key-value pairs or editing existing key-value pairs.
+1. Changes are tracked and can be reverted by topic owners and moderators: either for the whole topic or for a specific data point.
+1. Discussion space would be present here as well.
+1. The page links back to the data collector page in case the user decides some data needs to be added. Similarly, over there users will be given links to come here if they want to edit something and if this editing / improving instance exists for that topic.
+
+
+## Backend
 ### Backend option 1 : Use Openstreetmap to collect this data.
 **Pros**
 * Existing database backend, so no need to develop our own.
@@ -41,7 +56,7 @@ Here's where we differentiate from OSM. The website has different topics, listed
 * the data we want to collect may be map-based, but not cartographic or appropriate for putting on a general-purpose map. Example: Rent prices, popular wada-pav stalls
 * Since the data we'd want to collect can be raw, not thoroughly structured / referenced in nature, we wouldn't want to use a db where there is global moderator monitoring and things can get flagged and deleted beyond our control. We may want to push finalized data to OSM, but at collection stage it may be better to have a "safe space" so to say.
 
-### Backend option 2 : Use Mapbox API to collect this data
+#### Backend option 2 : Use Mapbox API to collect this data
 * See article: [The Datasets API is now available to all!](https://blog.mapbox.com/the-datasets-api-is-now-available-to-all-29942ac49015)
 * See [Mapbox API Documentation](https://www.mapbox.com/api-documentation/#datasets)
 * See this [discussion on Bangmandu.in repo](https://github.com/geohacker/bangmandu/issues/4)
@@ -56,7 +71,7 @@ Here's where we differentiate from OSM. The website has different topics, listed
 **Grace:**
 * Mapbox has pay-as-you-go mode, which could be relied upon in initial days when we don't know how things will pan out.
 
-### Backend option 3 : Make own database
+#### Backend option 3 : Make own database
 * DB structure has to be compatible with the extensible key-value pairs structure. Regular MySQL tables won't do.
 * Need to figure out options for this. Have to find something that works on a server/config that doesn't cost the moon.
 
