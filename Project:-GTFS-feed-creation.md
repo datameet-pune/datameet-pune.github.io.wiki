@@ -62,6 +62,8 @@ Please study the GTFS reference site for knowing more about these files/tables.
 
 After understanding the above (gulp!), program it so that given an input with **stops.txt, routes-db** and **sequence-db** filled in, the program generates the remaining sheets (need not be as sheets in an excel.. that was just for my convenience. Output will be each of these sheets being a text file in csv format.)
 
+Here's [a page on understanding the GTFS format](https://github.com/answerquest/Bus-Route-Management-System/wiki/Understanding-GTFS), by studying a real GTFS data snippet.
+
 #### Basic Algorithm:
 1. Pick one route from ```routes-db``` sheet.
 2. Load timings values from ```routes-db``` sheet for that route.
@@ -83,7 +85,7 @@ After understanding the above (gulp!), program it so that given an input with **
 
 ### 6] Clarification
 
-As initial dummy data I&#39;ve copied two routes from the PMPML database (also attached), so the id&#39;s are from there. Please ignore the -D suffix as in GTFS one route will have trips defined under it going up or down. For the sake of simplicity I have not defined the return (up) journeys here yet. We&#39;ll probably have to add columns in the routes-db sheet to define timings for return trips.
+As initial dummy data I've copied two routes from the PMPML database (also attached), so the id&#39;s are from there. Please ignore the -D suffix as in GTFS one route will have trips defined under it going up or down. For the sake of simplicity I have not defined the return (up) journeys here yet. We&#39;ll probably have to add columns in the routes-db sheet to define timings for return trips.
 
 ### 7] Bigger Picture:
 
@@ -91,7 +93,7 @@ This task / project ties in to a long term process of improving PMPML through in
 
 ### 8] Open for design inputs 
 
-If you feel that the internal db can be structured in a better way, please put the better structure forward and let&#39;s adapt to that. Have to do this in consultation with the other projects if they&#39;ve started, since their output is the internal db.
+If you feel that the internal db can be structured in a better way, please put the better structure forward and let's adapt to that. Have to do this in consultation with the other projects if they've started, since their output is the internal db.
 
 ## Taking this forward
 
