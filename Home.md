@@ -29,6 +29,8 @@ Projects listing:
 
 ## Maps, Administrative
 
+#### [[GIS for Community Forest Management]]
+
 #### [[OSM Mapping Party for rural Maharashtra]]
 
 #### [[Maharashtra Villages mapping]]
