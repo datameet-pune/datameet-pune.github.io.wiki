@@ -31,7 +31,7 @@ Projects listing:
 
 #### [[GIS for Community Forest Management]]
 
-#### [[OSM Mapping Party for rural Maharashtra]]
+#### [[Rural Roads Mapping Activity]]
 
 #### [[Maharashtra Villages mapping]]
 
