@@ -19,6 +19,6 @@ Village communities in these areas are now coming together to collectively plan 
 
 We need help with the above tasks, most of it is volunteer work and some may involve an honorarium. Those interested and willing to commit time please contact us at pune [at] datameet.org. If we have enough volunteers we may do a meetup to work together on this
 
-Best
-Craig
+Best<br>
+Craig<br>
 DataMeet Pune Chapter
