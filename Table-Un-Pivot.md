@@ -63,3 +63,6 @@ Alter the Mr.Data Converter script used here so it doesn't sort the columns' ent
 > OR
 
 Re-do the whole thing to take a 2D table and produce unpivoted output.
+
+### Links
+- <https://blogs.worldbank.org/opendata/unpivoting-data-excel-open-refine-and-python> - Unpivoting Data with Excel, Open Refine and Python
