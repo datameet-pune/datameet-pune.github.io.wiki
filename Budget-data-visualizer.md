@@ -22,3 +22,4 @@ Do it with more than one numerical data field. Example: different years' expendi
 * <https://www.jstree.com/> jsTree : open source library for rendering collapsible JSON
 * [Treeview Style Hierarchical Table with jQuery and D3.js](http://www.jqueryscript.net/table/Treeview-Style-Hierarchical-Table-with-jQuery-D3.js-Treetable.html)
 * [Display table data like folders and files](http://www.jqueryscript.net/table/jQuery-Plugin-For-Displaying-A-Tree-Of-Data-In-A-Table-treetable.html)
+* [Tabulator.js](http://tabulator.info/examples/3.4?#filter) - A javascript library that does a lot of stuff with JSON and HTML tables.
