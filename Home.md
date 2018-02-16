@@ -6,9 +6,6 @@ We'll be using this space to document the projects we do.
 
 Contact a human : nikhil.js [at] gmail.com 
 
----- 
-
-## [[Tasks for Interns]]
 
 ---- 
 
