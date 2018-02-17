@@ -1,0 +1,1 @@
+See [project: Adding Indian place names to Spellcheck Dictionaries](https://github.com/datameet-pune/datameet-pune.github.io/issues/5)
