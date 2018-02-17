@@ -39,6 +39,8 @@ Projects listing:
 #### [[Pune Development Plan]]
 
 #### [[Exploring GIS data for India]]
+
+#### [[Adding Indian place names to Spellcheck Dictionaries]]
 ----
 
 ## Water, Weather
