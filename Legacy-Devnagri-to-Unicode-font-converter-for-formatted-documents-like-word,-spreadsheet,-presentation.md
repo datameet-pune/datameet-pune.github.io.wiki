@@ -19,3 +19,4 @@ Scores of documents in government offices have been written using legacy text si
 
 ## Links
 - [CDAC page on Multilingual](https://www.cdac.in/index.aspx?id=mlingual)
+- [Unicode Converter for Punjabi fonts developed by CDAC](https://www.cdac.in/index.aspx?id=mc_ilf_UnicodeConverter)
