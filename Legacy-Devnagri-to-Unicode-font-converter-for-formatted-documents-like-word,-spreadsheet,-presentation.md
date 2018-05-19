@@ -17,3 +17,5 @@ When we have to convert entire documents that have formatting done in them, and 
 ## Use cases
 Scores of documents in government offices have been written using legacy text since years, and the offices have a standing order (Note: find the the exact GR for Maharashtra and insert link here) to convert all of these documents to Unicode. Most folks don't even know about the presence of the simple scripts linked above. Having an automated solution that converts entire docs while taking care of the problems mentioned above. would greatly help in bringing all documents up to Unicode. There are probably several non-governmental institutions and companies too having this same issue. Whoever has been using Indian languages in computers before Unicode Devnagri became mainstream, is probably facing this issue and can use this solution.
 
+## Links
+- [CDAC page on Multilingual](https://www.cdac.in/index.aspx?id=mlingual)
