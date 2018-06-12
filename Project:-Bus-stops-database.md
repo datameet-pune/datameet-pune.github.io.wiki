@@ -70,7 +70,7 @@ _Recommendation from Nikhil: We can use a tool called [OpenRefine](http://openre
 1. There were many modes of clustering available.. tried them all. 
 1. Did this process with English names only for now. 
 1. The output data file is here: [bus-combined-en-normalized.csv](http://nikhilvj.cu.cc/files/pmpml/bus-combined-en-normalized.csv) ([zip](http://nikhilvj.cu.cc/files/pmpml/bus-combined-en-normalized.csv.zip)) 
-1. You can run a Start assigdiff check on the stop names and ~normalized~ columns to see which entries are changed. 
+1. You can run a [diff check](https://diffchecker.com) on the stop names and ~normalized~ columns to see which entries are changed. 
 1. After normalizing, the venn diagram comes like this: [See screenshot](http://i.imgur.com/0hq25tr.png)
 1. Analysis: Number of unique stop names has reduced from 2396 to 2320 post normalizing. Of this, 96.4% are referenced in BRT or nonBRT unique stop listings, which means they just have to be assigned a UID, and through direct text matching their entries in the full listing can be assigned the UID too. With some manual inspection and lat-long lookup, it may be possible to reconcile the outlier entries too. [See Screenshot](http://i.imgur.com/0hq25tr.png)
 1. Loaded all the data into [this google spreadsheet](https://drive.google.com/open?id=1akjl1ntbA3NcUkxCMoCp_3CZ8MoAwV65xqOPAIh_g3I). We can work on assigning UID etc there. First worksheet has all the bus stop entries combined, with english names normalized (as described above). This is split back into the original lists in subsequent worksheets.
