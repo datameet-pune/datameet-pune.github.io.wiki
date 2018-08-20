@@ -47,3 +47,11 @@ We encountered this situation in the [[Water Cup 2017 participating villages]] p
 
 ![image](http://i.imgur.com/YChkJLV.jpg)
 
+----
+
+### Update, 20 Aug 2018  
+Some libraries in JS and Python that can do this:  
+- https://marcobonzanini.com/2015/02/25/fuzzy-string-matching-in-python/
+- https://jellyfish.readthedocs.io/en/latest/comparison.html
+- http://listjs.com/examples/fuzzy-search/
+- https://www.htmlgoodies.com/beyond/javascript/js-ref/a-guide-to-javascript-fuzzy-search-libraries.html
