@@ -24,3 +24,4 @@ Do it with more than one numerical data field. Example: different years' expendi
 * [Display table data like folders and files](http://www.jqueryscript.net/table/jQuery-Plugin-For-Displaying-A-Tree-Of-Data-In-A-Table-treetable.html)
 * [Tabulator.js](http://tabulator.info/examples/3.4?#filter) - A javascript library that does a lot of stuff with JSON and HTML tables. Has trigger functions for when someone clicks a row, can pass the row's data in javascript.
 * [W2UI Grids](http://w2ui.com/web/demo/grid): supports [Hierarchical Grids](http://w2ui.com/web/demos/#!grid/grid-7)
+* [Tabulator : nested data trees](http://tabulator.info/examples/4.1?#tree) : they have an easy way of handling nesting.
